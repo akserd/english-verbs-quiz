@@ -1,4 +1,4 @@
-import type { Correction, Verdict } from '../shared/contract';
+import type { Correction, Question, Verdict } from '../shared/contract';
 import { T } from '../shared/testids';
 
 const BADGE: Record<Verdict, { label: string; cls: string }> = {
@@ -10,15 +10,20 @@ const BADGE: Record<Verdict, { label: string; cls: string }> = {
 };
 
 interface Props {
+  question: Question;
   correction: Correction;
   userAnswer: string;
   onNext: () => void;
 }
 
-export function CorrectionPanel({ correction, userAnswer, onNext }: Props) {
+export function CorrectionPanel({ question, correction, userAnswer, onNext }: Props) {
   const badge = BADGE[correction.verdict];
   return (
     <section className="card" data-testid={T.correction} aria-live="polite">
+      <div className="recap">
+        <div className="shown-verb">{question.shownVerb}</div>
+        <div className="sentence">{question.sentence}</div>
+      </div>
       <div>
         <span className={`badge ${badge.cls}`} data-testid={T.verdict}>
           {badge.label}

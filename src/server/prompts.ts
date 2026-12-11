@@ -12,9 +12,11 @@ Return ONE question as JSON only.
 
 Fields:
 - shownVerb: the verb's infinitive in the SOURCE language. English source: "to " + englishBase ("to lie", "to give up"). French source: the French infinitive ("s'allonger", "manquer"), never English.
-- sentence: one natural sentence in the SOURCE language (any tense) using shownVerb in ONE precise sense, so the context makes the meaning unambiguous. 6-20 words.
+- sentence: one natural sentence in the SOURCE language (any tense) that uses shownVerb ITSELF (conjugated), not a synonym, in ONE precise sense, so the context makes the meaning unambiguous. 6-20 words.
+- verbInSentence: shownVerb exactly as it is written in the sentence ("lay", "manques", "gave up").
 - sense: short English gloss of that sense ("to tolerate", "to feel the absence of someone").
-- englishBase: English base form of the verb for that sense (phrasal verbs allowed: "give up").
+- englishBase: English base form of the verb for that sense (phrasal verbs allowed: "give up"). For a French source, it is the usual English translation of shownVerb in this sentence.
+- past, pastParticiple: the English past and past participle of englishBase in this sense ("went", "gone"). Check them: they must match the requested verb type.
 
 Verb type (of englishBase IN THIS SENSE):
 - irregular: past or past participle NOT formed with -ed (go/went/gone, lie/lay/lain, hang/hung, cut/cut, bear/bore/borne).

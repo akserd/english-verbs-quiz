@@ -33,13 +33,49 @@ async function callValidated<T>(llm: LlmClient, req: LlmRequest, parse: (raw: un
   throw new LlmOutputError(`LLM output invalid after ${MAX_ATTEMPTS} attempts: ${msg.slice(0, 200)}`);
 }
 
-const GeneratedSchema = QuestionSchema.pick({ shownVerb: true, sentence: true, sense: true, englishBase: true });
+// The model also returns self-check fields (not part of Question) that code verifies, then drops.
+// They are required in the schema sent to Gemini, optional when parsing (older recordings/fakes lack them).
+const SelfCheck = {
+  /** shownVerb exactly as conjugated in the sentence ("lay", "manques"). */
+  verbInSentence: z.string().min(1).max(60),
+  /** English past and past participle of englishBase in this sense. */
+  past: z.string().min(1).max(60),
+  pastParticiple: z.string().min(1).max(60),
+};
+const q = QuestionSchema.shape;
+const GeneratedSchema = z.object({
+  shownVerb: q.shownVerb,
+  sentence: q.sentence,
+  verbInSentence: SelfCheck.verbInSentence.optional(),
+  sense: q.sense,
+  englishBase: q.englishBase,
+  past: SelfCheck.past.optional(),
+  pastParticiple: SelfCheck.pastParticiple.optional(),
+});
 
-export const questionJsonSchema = z.toJSONSchema(GeneratedSchema) as Record<string, unknown>;
+export const questionJsonSchema = z.toJSONSchema(
+  z.object({
+    shownVerb: q.shownVerb,
+    sentence: q.sentence,
+    verbInSentence: SelfCheck.verbInSentence,
+    sense: q.sense,
+    englishBase: q.englishBase,
+    past: SelfCheck.past,
+    pastParticiple: SelfCheck.pastParticiple,
+  }),
+) as Record<string, unknown>;
+
+/** True when every variant of the form ("learned / learnt", "gave up") is built with -ed on the main verb. */
+export const isEdForm = (form: string) =>
+  form
+    .split(/\s*(?:\/|,|\bor\b)\s*/)
+    .map((v) => normVerb(v).split(' ')[0] ?? '')
+    .filter(Boolean)
+    .every((w) => w.endsWith('ed'));
 
 /** Checks model output against the request; returns the Question with forced settings. */
 export function validateGenerated(raw: unknown, req: z.infer<typeof GenerateRequestSchema>): Question {
-  const g = GeneratedSchema.parse(raw);
+  const { verbInSentence, past, pastParticiple, ...g } = GeneratedSchema.parse(raw);
   const base = normVerb(g.englishBase);
   if (req.reviewVerb && base !== normVerb(req.reviewVerb)) throw new Error(`review verb not honoured: ${g.englishBase}`);
   if (!req.reviewVerb && req.avoid.map(normVerb).includes(base)) throw new Error(`avoided verb returned: ${g.englishBase}`);
@@ -48,6 +84,13 @@ export function validateGenerated(raw: unknown, req: z.infer<typeof GenerateRequ
     throw new Error(`shownVerb "${g.shownVerb}" does not match englishBase "${g.englishBase}"`);
   if (req.direction === 'fr-en' && (g.shownVerb.trim().toLowerCase().startsWith('to ') || shown === base))
     throw new Error(`shownVerb "${g.shownVerb}" is not French`);
+  const lower = (t: string) => t.toLowerCase().replace(/[’`]/g, "'");
+  if (verbInSentence !== undefined && !lower(g.sentence).includes(lower(verbInSentence).trim()))
+    throw new Error(`sentence does not contain the shown verb form "${verbInSentence}"`);
+  if (!req.reviewVerb && past !== undefined && pastParticiple !== undefined) {
+    const regular = isEdForm(past) && isEdForm(pastParticiple);
+    if (regular !== (req.verbType === 'regular')) throw new Error(`verb type not honoured: ${g.englishBase} (${past}, ${pastParticiple})`);
+  }
   return { direction: req.direction, verbType: req.verbType, difficulty: req.difficulty, ...g };
 }
 

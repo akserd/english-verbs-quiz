@@ -37,7 +37,6 @@ export default function App() {
 
   return (
     <main className="app">
-      <h1>Verb Quiz</h1>
       <Settings
         value={settings}
         onChange={setSettings}
@@ -74,7 +73,7 @@ export default function App() {
         </p>
       )}
       {state.phase === 'correction' && (
-        <CorrectionPanel correction={state.correction} userAnswer={state.userAnswer} onNext={load} />
+        <CorrectionPanel question={state.question} correction={state.correction} userAnswer={state.userAnswer} onNext={load} />
       )}
       <StatsPanel
         stats={stats}
