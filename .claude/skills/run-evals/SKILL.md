@@ -13,7 +13,7 @@ Budget: `EVAL_DAILY_BUDGET` (default 150/day, Pacific reset) out of the 500 shar
 3. Triage failures by pattern, not one by one (e.g. "phrasal verbs lose particle", "false friends accepted", "explanation in French"). Details per case: `evals/reports/latest.json`.
 4. Fix the prompt in `src/server/prompts.ts` (rules in `.claude/rules/prompts.md`): add a numbered rule or a contrastive example for the pattern. Keep it short. Run `npm run check:fast` (unit/acceptance must stay green).
 5. Re-test only the failing ids: `npm run eval:live -- --ids C004,C017,…` (subset ≈ few requests). Iterate 4–5 while budget allows.
-6. When the subset passes: full `npm run eval:live` → writes `evals/reports/live.json`. If thresholds met → `npm run feature -- done F09` (it checks live.json matches the current prompt) → commit prompts + `evals/cache` + `evals/reports/live.json`.
+6. When the subset passes: full `npm run eval:live` → writes `evals/reports/live.json`. If thresholds met → `npm run feature -- done F09` (it checks live.json matches the current prompt) → commit and push prompts + `evals/cache` + `evals/reports/live.json`.
 7. Quota spent (runner prints it) → commit progress, `npm run feature -- block F09 "quota spent, resume tomorrow"`, report scores.
 
 If a golden case itself looks wrong (expected answer debatable), do NOT edit it: list it in your report for the human.

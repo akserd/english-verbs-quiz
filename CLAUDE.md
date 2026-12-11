@@ -19,7 +19,8 @@ Use the skills: `build-app` (whole backlog, autopilot), `implement-feature` (one
 - Never edit protected files: `specs/`, `tests/`, `evals/` (golden, reference, lib, cache, run.ts, thresholds), `scripts/`, `.claude/hooks`, contracts
   (`src/shared/contract.ts`, `src/shared/testids.ts`, `src/server/llm/types.ts`), configs. If one is wrong, run
   `npm run feature -- block <ID> "<why>"` and stop: a human decides.
-- Never weaken, skip or delete a test or threshold to get green. Never `git push` (human only).
+- Never weaken, skip or delete a test or threshold to get green. Push to `main` after each feature (owner's choice); never force-push.
+- CI (GitHub Actions: full check incl. e2e) is the source of truth after a push: `gh api "repos/akserd/english-verbs-quiz/actions/runs?per_page=1" --jq '.workflow_runs[0]|{status,conclusion,html_url}'`. Red CI = fix before the next feature.
 - Gemini quota is shared (500/day, evals capped by `EVAL_DAILY_BUDGET`): never call Gemini from tests; live evals only via `run-evals`.
 - `GEMINI_API_KEY` lives only in `.env` / Netlify env, read only in `netlify/functions` and `evals/run.ts`. Never print it.
 

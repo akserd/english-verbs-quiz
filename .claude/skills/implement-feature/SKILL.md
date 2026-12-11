@@ -14,8 +14,8 @@ Input: a feature ID (from `npm run feature -- next`).
 6. **Loop** (max 6 rounds):
    - `npx vitest run tests/acceptance/<ID>.* src/<touched files>` → fix the first failure only, re-run.
    - When green: `npm run check:fast`. Red elsewhere? You broke something: fix it, don't touch the test.
-   - UI features (F06, F07): also `npx playwright test` once (e2e mocks the API).
-7. **Done**: `npm run feature -- done <ID>` (re-runs checks; refuses if red) then `git add -A && git commit -m "feat(<ID>): <title>"`.
-8. **Stuck** (same failure after 3 distinct attempts, or the spec/test looks contradictory): `npm run feature -- block <ID> "<test name>: <precise reason>"`, commit WIP on the branch, continue with the next ready feature.
+   - UI features (F06, F07): also `npx playwright test` once if Chromium is installed (e2e mocks the API); otherwise CI runs it.
+7. **Done**: `npm run feature -- done <ID>` (re-runs checks; refuses if red) then `git add -A && git commit -m "feat(<ID>): <title>" && git push origin main`; check CI every ~60 s (max 15 min) and fix if red.
+8. **Stuck** (same failure after 3 distinct attempts, or the spec/test looks contradictory): `npm run feature -- block <ID> "<test name>: <precise reason>"`, commit and push, continue with the next ready feature.
 
 Never: edit tests/specs/contracts, `it.skip`, loosen assertions, catch-all `try {} catch {}` to hide errors, call real Gemini from tests.
