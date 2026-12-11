@@ -1,0 +1,1447 @@
+{
+"$comment": "PROTECTED reference for deterministic eval checks only (the app stores no verb list). Variants accepted; 'hang' (execute) and 'lie' (tell lies) are regular senses handled per case.",
+"verbs": {
+"arise": {
+"past": [
+"arose"
+],
+"pastParticiple": [
+"arisen"
+]
+},
+"awake": {
+"past": [
+"awoke"
+],
+"pastParticiple": [
+"awoken"
+]
+},
+"be": {
+"past": [
+"was",
+"were"
+],
+"pastParticiple": [
+"been"
+]
+},
+"bear": {
+"past": [
+"bore"
+],
+"pastParticiple": [
+"borne",
+"born"
+]
+},
+"beat": {
+"past": [
+"beat"
+],
+"pastParticiple": [
+"beaten",
+"beat"
+]
+},
+"become": {
+"past": [
+"became"
+],
+"pastParticiple": [
+"become"
+]
+},
+"begin": {
+"past": [
+"began"
+],
+"pastParticiple": [
+"begun"
+]
+},
+"bend": {
+"past": [
+"bent"
+],
+"pastParticiple": [
+"bent"
+]
+},
+"bet": {
+"past": [
+"bet",
+"betted"
+],
+"pastParticiple": [
+"bet",
+"betted"
+]
+},
+"bid": {
+"past": [
+"bid"
+],
+"pastParticiple": [
+"bid"
+]
+},
+"bind": {
+"past": [
+"bound"
+],
+"pastParticiple": [
+"bound"
+]
+},
+"bite": {
+"past": [
+"bit"
+],
+"pastParticiple": [
+"bitten"
+]
+},
+"bleed": {
+"past": [
+"bled"
+],
+"pastParticiple": [
+"bled"
+]
+},
+"blow": {
+"past": [
+"blew"
+],
+"pastParticiple": [
+"blown"
+]
+},
+"break": {
+"past": [
+"broke"
+],
+"pastParticiple": [
+"broken"
+]
+},
+"breed": {
+"past": [
+"bred"
+],
+"pastParticiple": [
+"bred"
+]
+},
+"bring": {
+"past": [
+"brought"
+],
+"pastParticiple": [
+"brought"
+]
+},
+"broadcast": {
+"past": [
+"broadcast"
+],
+"pastParticiple": [
+"broadcast"
+]
+},
+"build": {
+"past": [
+"built"
+],
+"pastParticiple": [
+"built"
+]
+},
+"burn": {
+"past": [
+"burnt",
+"burned"
+],
+"pastParticiple": [
+"burnt",
+"burned"
+]
+},
+"burst": {
+"past": [
+"burst"
+],
+"pastParticiple": [
+"burst"
+]
+},
+"buy": {
+"past": [
+"bought"
+],
+"pastParticiple": [
+"bought"
+]
+},
+"cast": {
+"past": [
+"cast"
+],
+"pastParticiple": [
+"cast"
+]
+},
+"catch": {
+"past": [
+"caught"
+],
+"pastParticiple": [
+"caught"
+]
+},
+"choose": {
+"past": [
+"chose"
+],
+"pastParticiple": [
+"chosen"
+]
+},
+"cling": {
+"past": [
+"clung"
+],
+"pastParticiple": [
+"clung"
+]
+},
+"come": {
+"past": [
+"came"
+],
+"pastParticiple": [
+"come"
+]
+},
+"cost": {
+"past": [
+"cost"
+],
+"pastParticiple": [
+"cost"
+]
+},
+"creep": {
+"past": [
+"crept"
+],
+"pastParticiple": [
+"crept"
+]
+},
+"cut": {
+"past": [
+"cut"
+],
+"pastParticiple": [
+"cut"
+]
+},
+"deal": {
+"past": [
+"dealt"
+],
+"pastParticiple": [
+"dealt"
+]
+},
+"dig": {
+"past": [
+"dug"
+],
+"pastParticiple": [
+"dug"
+]
+},
+"dive": {
+"past": [
+"dove",
+"dived"
+],
+"pastParticiple": [
+"dived"
+]
+},
+"do": {
+"past": [
+"did"
+],
+"pastParticiple": [
+"done"
+]
+},
+"draw": {
+"past": [
+"drew"
+],
+"pastParticiple": [
+"drawn"
+]
+},
+"dream": {
+"past": [
+"dreamt",
+"dreamed"
+],
+"pastParticiple": [
+"dreamt",
+"dreamed"
+]
+},
+"drink": {
+"past": [
+"drank"
+],
+"pastParticiple": [
+"drunk"
+]
+},
+"drive": {
+"past": [
+"drove"
+],
+"pastParticiple": [
+"driven"
+]
+},
+"dwell": {
+"past": [
+"dwelt",
+"dwelled"
+],
+"pastParticiple": [
+"dwelt",
+"dwelled"
+]
+},
+"eat": {
+"past": [
+"ate"
+],
+"pastParticiple": [
+"eaten"
+]
+},
+"fall": {
+"past": [
+"fell"
+],
+"pastParticiple": [
+"fallen"
+]
+},
+"feed": {
+"past": [
+"fed"
+],
+"pastParticiple": [
+"fed"
+]
+},
+"feel": {
+"past": [
+"felt"
+],
+"pastParticiple": [
+"felt"
+]
+},
+"fight": {
+"past": [
+"fought"
+],
+"pastParticiple": [
+"fought"
+]
+},
+"find": {
+"past": [
+"found"
+],
+"pastParticiple": [
+"found"
+]
+},
+"flee": {
+"past": [
+"fled"
+],
+"pastParticiple": [
+"fled"
+]
+},
+"fling": {
+"past": [
+"flung"
+],
+"pastParticiple": [
+"flung"
+]
+},
+"fly": {
+"past": [
+"flew"
+],
+"pastParticiple": [
+"flown"
+]
+},
+"forbid": {
+"past": [
+"forbade",
+"forbad"
+],
+"pastParticiple": [
+"forbidden"
+]
+},
+"forecast": {
+"past": [
+"forecast",
+"forecasted"
+],
+"pastParticiple": [
+"forecast",
+"forecasted"
+]
+},
+"foresee": {
+"past": [
+"foresaw"
+],
+"pastParticiple": [
+"foreseen"
+]
+},
+"forget": {
+"past": [
+"forgot"
+],
+"pastParticiple": [
+"forgotten"
+]
+},
+"forgive": {
+"past": [
+"forgave"
+],
+"pastParticiple": [
+"forgiven"
+]
+},
+"freeze": {
+"past": [
+"froze"
+],
+"pastParticiple": [
+"frozen"
+]
+},
+"get": {
+"past": [
+"got"
+],
+"pastParticiple": [
+"got",
+"gotten"
+]
+},
+"give": {
+"past": [
+"gave"
+],
+"pastParticiple": [
+"given"
+]
+},
+"go": {
+"past": [
+"went"
+],
+"pastParticiple": [
+"gone"
+]
+},
+"grind": {
+"past": [
+"ground"
+],
+"pastParticiple": [
+"ground"
+]
+},
+"grow": {
+"past": [
+"grew"
+],
+"pastParticiple": [
+"grown"
+]
+},
+"hang": {
+"past": [
+"hung"
+],
+"pastParticiple": [
+"hung"
+]
+},
+"have": {
+"past": [
+"had"
+],
+"pastParticiple": [
+"had"
+]
+},
+"hear": {
+"past": [
+"heard"
+],
+"pastParticiple": [
+"heard"
+]
+},
+"hide": {
+"past": [
+"hid"
+],
+"pastParticiple": [
+"hidden"
+]
+},
+"hit": {
+"past": [
+"hit"
+],
+"pastParticiple": [
+"hit"
+]
+},
+"hold": {
+"past": [
+"held"
+],
+"pastParticiple": [
+"held"
+]
+},
+"hurt": {
+"past": [
+"hurt"
+],
+"pastParticiple": [
+"hurt"
+]
+},
+"keep": {
+"past": [
+"kept"
+],
+"pastParticiple": [
+"kept"
+]
+},
+"kneel": {
+"past": [
+"knelt",
+"kneeled"
+],
+"pastParticiple": [
+"knelt",
+"kneeled"
+]
+},
+"know": {
+"past": [
+"knew"
+],
+"pastParticiple": [
+"known"
+]
+},
+"lay": {
+"past": [
+"laid"
+],
+"pastParticiple": [
+"laid"
+]
+},
+"lead": {
+"past": [
+"led"
+],
+"pastParticiple": [
+"led"
+]
+},
+"lean": {
+"past": [
+"leant",
+"leaned"
+],
+"pastParticiple": [
+"leant",
+"leaned"
+]
+},
+"leap": {
+"past": [
+"leapt",
+"leaped"
+],
+"pastParticiple": [
+"leapt",
+"leaped"
+]
+},
+"learn": {
+"past": [
+"learnt",
+"learned"
+],
+"pastParticiple": [
+"learnt",
+"learned"
+]
+},
+"leave": {
+"past": [
+"left"
+],
+"pastParticiple": [
+"left"
+]
+},
+"lend": {
+"past": [
+"lent"
+],
+"pastParticiple": [
+"lent"
+]
+},
+"let": {
+"past": [
+"let"
+],
+"pastParticiple": [
+"let"
+]
+},
+"lie": {
+"past": [
+"lay"
+],
+"pastParticiple": [
+"lain"
+]
+},
+"light": {
+"past": [
+"lit",
+"lighted"
+],
+"pastParticiple": [
+"lit",
+"lighted"
+]
+},
+"lose": {
+"past": [
+"lost"
+],
+"pastParticiple": [
+"lost"
+]
+},
+"make": {
+"past": [
+"made"
+],
+"pastParticiple": [
+"made"
+]
+},
+"mean": {
+"past": [
+"meant"
+],
+"pastParticiple": [
+"meant"
+]
+},
+"meet": {
+"past": [
+"met"
+],
+"pastParticiple": [
+"met"
+]
+},
+"mislead": {
+"past": [
+"misled"
+],
+"pastParticiple": [
+"misled"
+]
+},
+"mistake": {
+"past": [
+"mistook"
+],
+"pastParticiple": [
+"mistaken"
+]
+},
+"misunderstand": {
+"past": [
+"misunderstood"
+],
+"pastParticiple": [
+"misunderstood"
+]
+},
+"mow": {
+"past": [
+"mowed"
+],
+"pastParticiple": [
+"mown",
+"mowed"
+]
+},
+"overcome": {
+"past": [
+"overcame"
+],
+"pastParticiple": [
+"overcome"
+]
+},
+"overtake": {
+"past": [
+"overtook"
+],
+"pastParticiple": [
+"overtaken"
+]
+},
+"pay": {
+"past": [
+"paid"
+],
+"pastParticiple": [
+"paid"
+]
+},
+"prove": {
+"past": [
+"proved"
+],
+"pastParticiple": [
+"proven",
+"proved"
+]
+},
+"put": {
+"past": [
+"put"
+],
+"pastParticiple": [
+"put"
+]
+},
+"quit": {
+"past": [
+"quit",
+"quitted"
+],
+"pastParticiple": [
+"quit",
+"quitted"
+]
+},
+"read": {
+"past": [
+"read"
+],
+"pastParticiple": [
+"read"
+]
+},
+"rid": {
+"past": [
+"rid"
+],
+"pastParticiple": [
+"rid"
+]
+},
+"ride": {
+"past": [
+"rode"
+],
+"pastParticiple": [
+"ridden"
+]
+},
+"ring": {
+"past": [
+"rang"
+],
+"pastParticiple": [
+"rung"
+]
+},
+"rise": {
+"past": [
+"rose"
+],
+"pastParticiple": [
+"risen"
+]
+},
+"run": {
+"past": [
+"ran"
+],
+"pastParticiple": [
+"run"
+]
+},
+"saw": {
+"past": [
+"sawed"
+],
+"pastParticiple": [
+"sawn",
+"sawed"
+]
+},
+"say": {
+"past": [
+"said"
+],
+"pastParticiple": [
+"said"
+]
+},
+"see": {
+"past": [
+"saw"
+],
+"pastParticiple": [
+"seen"
+]
+},
+"seek": {
+"past": [
+"sought"
+],
+"pastParticiple": [
+"sought"
+]
+},
+"sell": {
+"past": [
+"sold"
+],
+"pastParticiple": [
+"sold"
+]
+},
+"send": {
+"past": [
+"sent"
+],
+"pastParticiple": [
+"sent"
+]
+},
+"set": {
+"past": [
+"set"
+],
+"pastParticiple": [
+"set"
+]
+},
+"sew": {
+"past": [
+"sewed"
+],
+"pastParticiple": [
+"sewn",
+"sewed"
+]
+},
+"shake": {
+"past": [
+"shook"
+],
+"pastParticiple": [
+"shaken"
+]
+},
+"shed": {
+"past": [
+"shed"
+],
+"pastParticiple": [
+"shed"
+]
+},
+"shine": {
+"past": [
+"shone",
+"shined"
+],
+"pastParticiple": [
+"shone",
+"shined"
+]
+},
+"shoot": {
+"past": [
+"shot"
+],
+"pastParticiple": [
+"shot"
+]
+},
+"show": {
+"past": [
+"showed"
+],
+"pastParticiple": [
+"shown",
+"showed"
+]
+},
+"shrink": {
+"past": [
+"shrank",
+"shrunk"
+],
+"pastParticiple": [
+"shrunk"
+]
+},
+"shut": {
+"past": [
+"shut"
+],
+"pastParticiple": [
+"shut"
+]
+},
+"sing": {
+"past": [
+"sang"
+],
+"pastParticiple": [
+"sung"
+]
+},
+"sink": {
+"past": [
+"sank"
+],
+"pastParticiple": [
+"sunk"
+]
+},
+"sit": {
+"past": [
+"sat"
+],
+"pastParticiple": [
+"sat"
+]
+},
+"slay": {
+"past": [
+"slew"
+],
+"pastParticiple": [
+"slain"
+]
+},
+"sleep": {
+"past": [
+"slept"
+],
+"pastParticiple": [
+"slept"
+]
+},
+"slide": {
+"past": [
+"slid"
+],
+"pastParticiple": [
+"slid"
+]
+},
+"sling": {
+"past": [
+"slung"
+],
+"pastParticiple": [
+"slung"
+]
+},
+"slit": {
+"past": [
+"slit"
+],
+"pastParticiple": [
+"slit"
+]
+},
+"smell": {
+"past": [
+"smelt",
+"smelled"
+],
+"pastParticiple": [
+"smelt",
+"smelled"
+]
+},
+"sow": {
+"past": [
+"sowed"
+],
+"pastParticiple": [
+"sown",
+"sowed"
+]
+},
+"speak": {
+"past": [
+"spoke"
+],
+"pastParticiple": [
+"spoken"
+]
+},
+"speed": {
+"past": [
+"sped",
+"speeded"
+],
+"pastParticiple": [
+"sped",
+"speeded"
+]
+},
+"spell": {
+"past": [
+"spelt",
+"spelled"
+],
+"pastParticiple": [
+"spelt",
+"spelled"
+]
+},
+"spend": {
+"past": [
+"spent"
+],
+"pastParticiple": [
+"spent"
+]
+},
+"spill": {
+"past": [
+"spilt",
+"spilled"
+],
+"pastParticiple": [
+"spilt",
+"spilled"
+]
+},
+"spin": {
+"past": [
+"spun"
+],
+"pastParticiple": [
+"spun"
+]
+},
+"spit": {
+"past": [
+"spat",
+"spit"
+],
+"pastParticiple": [
+"spat",
+"spit"
+]
+},
+"split": {
+"past": [
+"split"
+],
+"pastParticiple": [
+"split"
+]
+},
+"spoil": {
+"past": [
+"spoilt",
+"spoiled"
+],
+"pastParticiple": [
+"spoilt",
+"spoiled"
+]
+},
+"spread": {
+"past": [
+"spread"
+],
+"pastParticiple": [
+"spread"
+]
+},
+"spring": {
+"past": [
+"sprang",
+"sprung"
+],
+"pastParticiple": [
+"sprung"
+]
+},
+"stand": {
+"past": [
+"stood"
+],
+"pastParticiple": [
+"stood"
+]
+},
+"steal": {
+"past": [
+"stole"
+],
+"pastParticiple": [
+"stolen"
+]
+},
+"stick": {
+"past": [
+"stuck"
+],
+"pastParticiple": [
+"stuck"
+]
+},
+"sting": {
+"past": [
+"stung"
+],
+"pastParticiple": [
+"stung"
+]
+},
+"stink": {
+"past": [
+"stank",
+"stunk"
+],
+"pastParticiple": [
+"stunk"
+]
+},
+"stride": {
+"past": [
+"strode"
+],
+"pastParticiple": [
+"stridden"
+]
+},
+"strike": {
+"past": [
+"struck"
+],
+"pastParticiple": [
+"struck",
+"stricken"
+]
+},
+"string": {
+"past": [
+"strung"
+],
+"pastParticiple": [
+"strung"
+]
+},
+"strive": {
+"past": [
+"strove",
+"strived"
+],
+"pastParticiple": [
+"striven",
+"strived"
+]
+},
+"swear": {
+"past": [
+"swore"
+],
+"pastParticiple": [
+"sworn"
+]
+},
+"sweep": {
+"past": [
+"swept"
+],
+"pastParticiple": [
+"swept"
+]
+},
+"swell": {
+"past": [
+"swelled"
+],
+"pastParticiple": [
+"swollen",
+"swelled"
+]
+},
+"swim": {
+"past": [
+"swam"
+],
+"pastParticiple": [
+"swum"
+]
+},
+"swing": {
+"past": [
+"swung"
+],
+"pastParticiple": [
+"swung"
+]
+},
+"take": {
+"past": [
+"took"
+],
+"pastParticiple": [
+"taken"
+]
+},
+"teach": {
+"past": [
+"taught"
+],
+"pastParticiple": [
+"taught"
+]
+},
+"tear": {
+"past": [
+"tore"
+],
+"pastParticiple": [
+"torn"
+]
+},
+"tell": {
+"past": [
+"told"
+],
+"pastParticiple": [
+"told"
+]
+},
+"think": {
+"past": [
+"thought"
+],
+"pastParticiple": [
+"thought"
+]
+},
+"throw": {
+"past": [
+"threw"
+],
+"pastParticiple": [
+"thrown"
+]
+},
+"thrust": {
+"past": [
+"thrust"
+],
+"pastParticiple": [
+"thrust"
+]
+},
+"tread": {
+"past": [
+"trod"
+],
+"pastParticiple": [
+"trodden",
+"trod"
+]
+},
+"undergo": {
+"past": [
+"underwent"
+],
+"pastParticiple": [
+"undergone"
+]
+},
+"understand": {
+"past": [
+"understood"
+],
+"pastParticiple": [
+"understood"
+]
+},
+"undertake": {
+"past": [
+"undertook"
+],
+"pastParticiple": [
+"undertaken"
+]
+},
+"upset": {
+"past": [
+"upset"
+],
+"pastParticiple": [
+"upset"
+]
+},
+"wake": {
+"past": [
+"woke"
+],
+"pastParticiple": [
+"woken"
+]
+},
+"wear": {
+"past": [
+"wore"
+],
+"pastParticiple": [
+"worn"
+]
+},
+"weave": {
+"past": [
+"wove"
+],
+"pastParticiple": [
+"woven"
+]
+},
+"weep": {
+"past": [
+"wept"
+],
+"pastParticiple": [
+"wept"
+]
+},
+"wet": {
+"past": [
+"wet",
+"wetted"
+],
+"pastParticiple": [
+"wet",
+"wetted"
+]
+},
+"win": {
+"past": [
+"won"
+],
+"pastParticiple": [
+"won"
+]
+},
+"wind": {
+"past": [
+"wound"
+],
+"pastParticiple": [
+"wound"
+]
+},
+"withdraw": {
+"past": [
+"withdrew"
+],
+"pastParticiple": [
+"withdrawn"
+]
+},
+"withhold": {
+"past": [
+"withheld"
+],
+"pastParticiple": [
+"withheld"
+]
+},
+"withstand": {
+"past": [
+"withstood"
+],
+"pastParticiple": [
+"withstood"
+]
+},
+"wring": {
+"past": [
+"wrung"
+],
+"pastParticiple": [
+"wrung"
+]
+},
+"write": {
+"past": [
+"wrote"
+],
+"pastParticiple": [
+"written"
+]
+}
+}
+}

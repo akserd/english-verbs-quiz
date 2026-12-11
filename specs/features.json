@@ -1,0 +1,14 @@
+{
+  "$comment": "Backlog for the autonomous loop. Change status ONLY with `npm run feature -- <cmd>`. Order = build order.",
+  "features": [
+    { "id": "F02", "title": "Gemini LlmClient (JSON mode, schema, errors)", "spec": ["§2"], "files": ["src/server/llm/gemini.ts"], "dependsOn": [], "status": "todo" },
+    { "id": "F03", "title": "Question generation (prompt + validation + retry)", "spec": ["§3"], "files": ["src/server/prompts.ts", "src/server/quiz.ts"], "dependsOn": ["F02"], "status": "todo" },
+    { "id": "F04", "title": "Answer correction (step-by-step prompt + validation)", "spec": ["§4"], "files": ["src/server/prompts.ts", "src/server/quiz.ts"], "dependsOn": ["F02"], "status": "todo" },
+    { "id": "F05", "title": "Netlify Function POST /api/quiz", "spec": ["§5"], "files": ["netlify/functions/quiz.ts"], "dependsOn": ["F03", "F04"], "status": "todo" },
+    { "id": "F01", "title": "Dark app shell + settings form", "spec": ["§1", "§6"], "files": ["src/App.tsx", "src/client/"], "dependsOn": [], "status": "todo" },
+    { "id": "F06", "title": "Quiz flow UI (question, answer, correction, next)", "spec": ["§6"], "files": ["src/App.tsx", "src/client/"], "dependsOn": ["F01", "F05"], "status": "todo" },
+    { "id": "F07", "title": "Progress in localStorage + stats panel", "spec": ["§7"], "files": ["src/client/progress.ts", "src/client/"], "dependsOn": ["F06"], "status": "todo" },
+    { "id": "F08", "title": "Review mode for failed verbs", "spec": ["§8"], "files": ["src/client/"], "dependsOn": ["F07"], "status": "todo" },
+    { "id": "F09", "title": "Live evals meet thresholds (prompt tuning)", "spec": ["§3", "§4", "§9"], "files": ["src/server/prompts.ts"], "dependsOn": ["F03", "F04"], "status": "todo" }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+.claude/state/
+.claude/settings.local.json
+.quota/
+*.tsbuildinfo
+evals/reports/latest.json
+.harness-unlocked

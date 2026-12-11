@@ -1,0 +1,6 @@
+{
+  "$comment": "PROTECTED. Stop criteria for live evals (spec §9).",
+  "critical": 1.0,
+  "ambiguous": 0.9,
+  "minCoverage": 1.0
+}

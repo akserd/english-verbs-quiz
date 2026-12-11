@@ -1,0 +1,203 @@
+{
+ "$comment": "PROTECTED generation eval specs. Critical checks: schema, verbType honoured (vs evals/reference/irregular-verbs.json), direction (shownVerb language), reviewVerb honoured, avoid honoured. Ambiguous: sentence uses the verb in a recognisable form. Difficulty is printed for human spot-check.",
+ "cases": [
+  {
+   "id": "G001",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G002",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "medium",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G003",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G004",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G005",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G006",
+   "level": "critical",
+   "request": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "hard",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G007",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G008",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "medium",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G009",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G010",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G011",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G012",
+   "level": "critical",
+   "request": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "hard",
+    "avoid": []
+   }
+  },
+  {
+   "id": "G013",
+   "level": "critical",
+   "tags": [
+    "review"
+   ],
+   "request": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "avoid": [],
+    "reviewVerb": "seek"
+   }
+  },
+  {
+   "id": "G014",
+   "level": "critical",
+   "tags": [
+    "review"
+   ],
+   "request": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "avoid": [],
+    "reviewVerb": "pretend"
+   }
+  },
+  {
+   "id": "G015",
+   "level": "ambiguous",
+   "tags": [
+    "avoid"
+   ],
+   "request": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "avoid": [
+     "go",
+     "be",
+     "have",
+     "do",
+     "say",
+     "make",
+     "get",
+     "take",
+     "see",
+     "come",
+     "know",
+     "give"
+    ]
+   }
+  },
+  {
+   "id": "G016",
+   "level": "ambiguous",
+   "tags": [
+    "avoid"
+   ],
+   "request": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "avoid": [
+     "want",
+     "like",
+     "play",
+     "work",
+     "open",
+     "walk",
+     "talk",
+     "look",
+     "watch",
+     "help"
+    ]
+   }
+  }
+ ]
+}
