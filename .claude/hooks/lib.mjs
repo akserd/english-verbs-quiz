@@ -25,6 +25,7 @@ export const PROTECTED = [
   /^\.claude\/(hooks\/|settings\.json$)/,
   /^(vitest|playwright)\.config\.ts$/,
   /^(eslint\.config\.js|tsconfig\.json)$/,
+  /^\.github\//,
   /^\.harness-unlocked$/,
 ];
 export const rel = (p) => relative(ROOT, resolve(ROOT, p)).split('\\').join('/');
