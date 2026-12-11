@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { DEFAULT_SETTINGS, Settings, type QuizSettings } from './client/Settings';
 import { QuestionCard } from './client/QuestionCard';
 import { CorrectionPanel } from './client/CorrectionPanel';
@@ -12,8 +12,23 @@ export default function App() {
   const [settings, setSettings] = useState<QuizSettings>(DEFAULT_SETTINGS);
   const [progress] = useState(() => createProgressStore(localStorage));
   const [stats, setStats] = useState(() => progress.stats());
+  const [reviewing, setReviewing] = useState(false);
+  // Review queue: failed verbs still to ask in this review session.
+  const reviewQueue = useRef<string[] | null>(null);
+
+  const nextRequest = () => {
+    if (reviewQueue.current) {
+      if (reviewQueue.current.length === 0) reviewQueue.current = progress.failedVerbs();
+      const reviewVerb = reviewQueue.current.shift();
+      if (reviewVerb) return { ...settings, avoid: [], reviewVerb };
+      reviewQueue.current = null;
+      setReviewing(false);
+    }
+    return { ...settings, avoid: progress.recent() };
+  };
+
   const { state, load, answer } = useQuiz({
-    nextRequest: () => ({ ...settings, avoid: progress.recent() }),
+    nextRequest,
     onCorrected: (question, correction) => {
       progress.record(question.englishBase, correction.isCorrect);
       setStats(progress.stats());
@@ -23,7 +38,16 @@ export default function App() {
   return (
     <main className="app">
       <h1>Verb Quiz</h1>
-      <Settings value={settings} onChange={setSettings} onStart={load} />
+      <Settings
+        value={settings}
+        onChange={setSettings}
+        onStart={() => {
+          reviewQueue.current = null;
+          setReviewing(false);
+          load();
+        }}
+      />
+      {reviewing && <p className="muted">Review mode: practising your mistakes.</p>}
       {state.phase === 'loading' && (
         <p className="card muted" data-testid={T.loading} role="status">
           Loading…
@@ -52,7 +76,15 @@ export default function App() {
       {state.phase === 'correction' && (
         <CorrectionPanel correction={state.correction} userAnswer={state.userAnswer} onNext={load} />
       )}
-      <StatsPanel stats={stats} />
+      <StatsPanel
+        stats={stats}
+        reviewing={reviewing}
+        onReview={() => {
+          reviewQueue.current = progress.failedVerbs();
+          setReviewing(true);
+          load();
+        }}
+      />
     </main>
   );
 }

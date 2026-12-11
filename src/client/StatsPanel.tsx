@@ -1,7 +1,13 @@
 import type { ProgressStats } from './progress';
 import { T } from '../shared/testids';
 
-export function StatsPanel({ stats }: { stats: ProgressStats }) {
+interface Props {
+  stats: ProgressStats;
+  onReview: () => void;
+  reviewing: boolean;
+}
+
+export function StatsPanel({ stats, onReview, reviewing }: Props) {
   return (
     <section className="card stats" data-testid={T.stats}>
       <div className="row">
@@ -18,6 +24,9 @@ export function StatsPanel({ stats }: { stats: ProgressStats }) {
           {stats.failedVerbs.length === 0 ? <li className="muted">none</li> : stats.failedVerbs.map((v) => <li key={v}>{v}</li>)}
         </ul>
       </div>
+      <button type="button" data-testid={T.review} onClick={onReview} disabled={stats.failedVerbs.length === 0}>
+        {reviewing ? 'Restart review' : 'Review mistakes'}
+      </button>
     </section>
   );
 }
