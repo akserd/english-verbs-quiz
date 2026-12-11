@@ -132,7 +132,8 @@
         "F03",
         "F04"
       ],
-      "status": "in_progress"
+      "status": "blocked",
+      "blockedReason": "C073 (set accepted as typo of sit) needs a correction-prompt change + full re-record (~110 req); user postponed evals and 3 spec changes (default fr-en, mixed verb types, English example sentence) on 2026-12-11"
     }
   ]
 }
