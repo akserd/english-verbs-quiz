@@ -1,6 +1,8 @@
 // Quiz logic for features F03 (generation) and F04 (correction). Keep the exported signatures.
 import { z } from 'zod';
 import {
+  CorrectionSchema,
+  CorrectRequestSchema,
   GenerateRequestSchema,
   QuestionSchema,
   type Correction,
@@ -8,8 +10,8 @@ import {
   type GenerateRequest,
   type Question,
 } from '../shared/contract';
-import { buildGenerationPrompt } from './prompts';
-import { LlmOutputError, NotImplementedError, type LlmClient, type LlmRequest } from './llm/types';
+import { buildCorrectionPrompt, buildGenerationPrompt } from './prompts';
+import { LlmOutputError, type LlmClient, type LlmRequest } from './llm/types';
 
 const MAX_ATTEMPTS = 2;
 
@@ -57,6 +59,12 @@ export async function generateQuestion(llm: LlmClient, req: GenerateRequest): Pr
   );
 }
 
-export async function correctAnswer(_llm: LlmClient, _req: CorrectRequest): Promise<Correction> {
-  throw new NotImplementedError('F04 correctAnswer');
+export const correctionJsonSchema = z.toJSONSchema(z.object(CorrectionSchema.shape)) as Record<string, unknown>;
+
+export async function correctAnswer(llm: LlmClient, req: CorrectRequest): Promise<Correction> {
+  const r = CorrectRequestSchema.parse(req);
+  const { system, prompt } = buildCorrectionPrompt(r);
+  return callValidated(llm, { kind: 'correct', system, prompt, jsonSchema: correctionJsonSchema, temperature: 0 }, (raw) =>
+    CorrectionSchema.parse(raw),
+  );
 }
