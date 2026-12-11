@@ -1,4 +1,13 @@
-// STUB — implemented by features F01, F06, F07, F08.
+import { useState } from 'react';
+import { DEFAULT_SETTINGS, Settings, type QuizSettings } from './client/Settings';
+import './client/styles.css';
+
 export default function App() {
-  return <main>Verb Quiz — not built yet</main>;
+  const [settings, setSettings] = useState<QuizSettings>(DEFAULT_SETTINGS);
+  return (
+    <main className="app">
+      <h1>Verb Quiz</h1>
+      <Settings value={settings} onChange={setSettings} onStart={() => undefined} />
+    </main>
+  );
 }
