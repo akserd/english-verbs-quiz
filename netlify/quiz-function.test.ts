@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { FakeLlm } from '../../tests/fakes/fake-llm';
-import { createHandler } from './quiz';
+import { FakeLlm } from '../tests/fakes/fake-llm';
+import { createHandler } from './functions/quiz';
 
 describe('quiz handler', () => {
   it('returns method_not_allowed body on GET', async () => {
