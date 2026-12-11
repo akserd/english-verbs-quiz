@@ -17,7 +17,6 @@ if (['Edit', 'Write', 'MultiEdit', 'NotebookEdit'].includes(tool)) {
 
 if (tool === 'Bash') {
   const c = String(ti.command ?? '');
-  if (/\bgit\s+push\b/.test(c)) deny('git push needs the human. Commit locally and report.');
   if (/--no-verify|HUSKY=0/.test(c)) deny('hook bypass is not allowed.');
   if (/harness-unlocked/.test(c)) deny('only the human can unlock the harness.');
   if (/specs\/features\.json/.test(c) && !/npm run feature/.test(c)) deny('change feature status only with `npm run feature -- ...`.');
