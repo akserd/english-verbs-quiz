@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:56:45.837Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "weave",
+   "past": "wove",
+   "pastParticiple": "woven"
+  },
+  "isIrregular": true,
+  "translation": "tisser",
+  "explanation": "Your answer is correct. 'Tisser' is the exact translation of the verb 'to weave' in this context."
+ }
+}

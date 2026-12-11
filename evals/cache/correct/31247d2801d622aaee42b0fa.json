@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T10:00:30.035Z",
+ "output": {
+  "verdict": "accepted_typo",
+  "isCorrect": true,
+  "forms": {
+   "base": "take",
+   "past": "took",
+   "pastParticiple": "taken"
+  },
+  "isIrregular": true,
+  "translation": "prendre",
+  "explanation": "Your answer has a slight spelling mistake. The correct English verb is take."
+ }
+}

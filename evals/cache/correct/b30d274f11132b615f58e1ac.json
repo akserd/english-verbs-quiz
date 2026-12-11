@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:59:31.958Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "give up",
+   "past": "gave up",
+   "pastParticiple": "given up"
+  },
+  "isIrregular": true,
+  "translation": "abandonner",
+  "explanation": "Your answer 'give up' is the correct phrasal verb to translate 'abandonner' in the sense of stopping an activity or studies."
+ }
+}

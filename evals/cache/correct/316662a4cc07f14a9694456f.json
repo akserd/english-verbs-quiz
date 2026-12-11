@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T10:01:45.238Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "sleep",
+   "past": "slept",
+   "pastParticiple": "slept"
+  },
+  "isIrregular": true,
+  "translation": "sleep",
+  "explanation": "The learner answer \"asdf\" is nonsense and does not translate the French verb \"dormir\". The expected answer is \"sleep\"."
+ }
+}

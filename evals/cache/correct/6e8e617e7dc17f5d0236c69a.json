@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:55:37.293Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "steal",
+   "past": "stole",
+   "pastParticiple": "stolen"
+  },
+  "isIrregular": true,
+  "translation": "voler",
+  "explanation": "The verb 'to steal' means to take something without permission. The standard French translation for this verb is 'voler'."
+ }
+}

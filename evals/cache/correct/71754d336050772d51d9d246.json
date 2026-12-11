@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T10:00:37.745Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "put on",
+   "past": "put on",
+   "pastParticiple": "put on"
+  },
+  "isIrregular": true,
+  "translation": "mettre",
+  "explanation": "Your answer is correct. 'Put on' is the exact phrasal verb used for clothing in this context."
+ }
+}

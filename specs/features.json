@@ -132,8 +132,7 @@
         "F03",
         "F04"
       ],
-      "status": "blocked",
-      "blockedReason": "quota spent, resume tomorrow: prompts tuned; 34/118 cases recorded with current prompts all pass (critical 103/103, ambiguous 16/16); full live run needed after 09:00 Paris"
+      "status": "in_progress"
     }
   ]
 }

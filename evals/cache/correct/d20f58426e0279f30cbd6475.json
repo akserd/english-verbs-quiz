@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:53:45.457Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "put off",
+   "past": "put off",
+   "pastParticiple": "put off"
+  },
+  "isIrregular": true,
+  "translation": "repousser",
+  "explanation": "Correct. 'Repousser' is the standard translation for the phrasal verb 'to put off' meaning to postpone an event."
+ }
+}

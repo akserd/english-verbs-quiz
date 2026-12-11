@@ -1,0 +1,4905 @@
+{
+ "at": "2026-12-11T10:01:45.240Z",
+ "mode": "live",
+ "model": "gemini-3.5-flash-lite",
+ "partial": false,
+ "promptsHash": "578506fe1dd94808",
+ "goldenHash": "a712f80dbbfb0dfe",
+ "liveCalls": 95,
+ "summary": {
+  "critical": {
+   "pass": 407,
+   "total": 409,
+   "rate": 0.9951100244498777
+  },
+  "ambiguous": {
+   "pass": 39,
+   "total": 40,
+   "rate": 0.975
+  },
+  "coverage": {
+   "scored": 118,
+   "total": 118,
+   "rate": 1
+  },
+  "meetsThresholds": false
+ },
+ "results": [
+  {
+   "id": "G001",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "smile for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to smile\" / base \"smile\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She always smiles when she hears good news."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "shownVerb": "to smile",
+    "sentence": "She always smiles when she hears good news.",
+    "sense": "to form one's features into a pleased or kind expression",
+    "englishBase": "smile"
+   }
+  },
+  {
+   "id": "G002",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "deserve for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to deserve\" / base \"deserve\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She really deserves a promotion after all her hard work this year."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "medium",
+    "shownVerb": "to deserve",
+    "sentence": "She really deserves a promotion after all her hard work this year.",
+    "sense": "to be worthy of",
+    "englishBase": "deserve"
+   }
+  },
+  {
+   "id": "G003",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "pretend for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to pretend\" / base \"pretend\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She decided to pretend that she was happy with the gift."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "shownVerb": "to pretend",
+    "sentence": "She decided to pretend that she was happy with the gift.",
+    "sense": "to act as if something is true when it is not",
+    "englishBase": "pretend"
+   }
+  },
+  {
+   "id": "G004",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "throw for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to throw\" / base \"throw\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She decided to throw the old ball into the yard for her dog."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "shownVerb": "to throw",
+    "sentence": "She decided to throw the old ball into the yard for her dog.",
+    "sense": "to propel something through the air with a movement of the arm and hand",
+    "englishBase": "throw"
+   }
+  },
+  {
+   "id": "G005",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "bear for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to bear\" / base \"bear\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She could not bear the loud noise of the construction outside."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "shownVerb": "to bear",
+    "sentence": "She could not bear the loud noise of the construction outside.",
+    "sense": "to tolerate",
+    "englishBase": "bear"
+   }
+  },
+  {
+   "id": "G006",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "fling for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to fling\" / base \"fling\""
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "He decided to fling his old books into the recycling bin."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "hard",
+    "shownVerb": "to fling",
+    "sentence": "He decided to fling his old books into the recycling bin.",
+    "sense": "to throw forcefully",
+    "englishBase": "fling"
+   }
+  },
+  {
+   "id": "G007",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "close for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"fermer\" / base \"close\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "N'oubliez pas de fermer la porte à clé."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "shownVerb": "fermer",
+    "sentence": "N'oubliez pas de fermer la porte à clé.",
+    "sense": "to close",
+    "englishBase": "close"
+   }
+  },
+  {
+   "id": "G008",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "deserve for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"mériter\" / base \"deserve\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Elle a vraiment mérité cette promotion après tant d'efforts."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "medium",
+    "shownVerb": "mériter",
+    "sentence": "Elle a vraiment mérité cette promotion après tant d'efforts.",
+    "sense": "to be worthy of or earn something",
+    "englishBase": "deserve"
+   }
+  },
+  {
+   "id": "G009",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "pretend for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"prétendre\" / base \"pretend\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Elle a prétendu être malade pour éviter la réunion importante."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "shownVerb": "prétendre",
+    "sentence": "Elle a prétendu être malade pour éviter la réunion importante.",
+    "sense": "to claim or assert something that is often false",
+    "englishBase": "pretend"
+   }
+  },
+  {
+   "id": "G010",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "drink for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"boire\" / base \"drink\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Chaque matin, il aime boire un grand verre de jus d'orange frais."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "shownVerb": "boire",
+    "sentence": "Chaque matin, il aime boire un grand verre de jus d'orange frais.",
+    "sense": "to consume a liquid",
+    "englishBase": "drink"
+   }
+  },
+  {
+   "id": "G011",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "bear for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"supporter\" / base \"bear\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Je ne peux plus supporter ce bruit incessant pendant mon travail."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "shownVerb": "supporter",
+    "sentence": "Je ne peux plus supporter ce bruit incessant pendant mon travail.",
+    "sense": "to tolerate",
+    "englishBase": "bear"
+   }
+  },
+  {
+   "id": "G012",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "cling for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"s'accrocher\" / base \"cling\""
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Il faut s'accrocher à ses rêves malgré les difficultés."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "irregular",
+    "difficulty": "hard",
+    "shownVerb": "s'accrocher",
+    "sentence": "Il faut s'accrocher à ses rêves malgré les difficultés.",
+    "sense": "to cling",
+    "englishBase": "cling"
+   }
+  },
+  {
+   "id": "G013",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "seek for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to seek\" / base \"seek\""
+    },
+    {
+     "name": "reviewVerb",
+     "level": "critical",
+     "pass": true,
+     "detail": "got seek"
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Many refugees seek asylum in neighboring countries to escape the ongoing conflic"
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "medium",
+    "shownVerb": "to seek",
+    "sentence": "Many refugees seek asylum in neighboring countries to escape the ongoing conflict.",
+    "sense": "to attempt to find or obtain something",
+    "englishBase": "seek"
+   }
+  },
+  {
+   "id": "G014",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "pretend for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"prétendre\" / base \"pretend\""
+    },
+    {
+     "name": "reviewVerb",
+     "level": "critical",
+     "pass": true,
+     "detail": "got pretend"
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Elle a décidé de prétendre qu'elle était malade pour éviter la réunion."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "hard",
+    "shownVerb": "prétendre",
+    "sentence": "Elle a décidé de prétendre qu'elle était malade pour éviter la réunion.",
+    "sense": "to simulate or act as if something is true",
+    "englishBase": "pretend"
+   }
+  },
+  {
+   "id": "G015",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "write for irregular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"to write\" / base \"write\""
+    },
+    {
+     "name": "avoid",
+     "level": "critical",
+     "pass": true,
+     "detail": "got write"
+    },
+    {
+     "name": "sentenceUsesVerb",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "She likes to write letters to her grandparents every single week."
+    }
+   ],
+   "output": {
+    "direction": "en-fr",
+    "verbType": "irregular",
+    "difficulty": "easy",
+    "shownVerb": "to write",
+    "sentence": "She likes to write letters to her grandparents every single week.",
+    "sense": "to compose text on a surface",
+    "englishBase": "write"
+   }
+  },
+  {
+   "id": "G016",
+   "suite": "generation",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verbType",
+     "level": "critical",
+     "pass": true,
+     "detail": "clean for regular"
+    },
+    {
+     "name": "direction",
+     "level": "critical",
+     "pass": true,
+     "detail": "shown \"nettoyer\" / base \"clean\""
+    },
+    {
+     "name": "avoid",
+     "level": "critical",
+     "pass": true,
+     "detail": "got clean"
+    },
+    {
+     "name": "sentenceIsFrench",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "Elle aime nettoyer sa chambre tous les samedis matin."
+    }
+   ],
+   "output": {
+    "direction": "fr-en",
+    "verbType": "regular",
+    "difficulty": "easy",
+    "shownVerb": "nettoyer",
+    "sentence": "Elle aime nettoyer sa chambre tous les samedis matin.",
+    "sense": "to clean",
+    "englishBase": "clean"
+   }
+  },
+  {
+   "id": "C001",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got go|went|gone"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Aller' is the standard French translation for the verb "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "go",
+     "past": "went",
+     "pastParticiple": "gone"
+    },
+    "isIrregular": true,
+    "translation": "aller",
+    "explanation": "Your answer is correct. 'Aller' is the standard French translation for the verb 'to go'."
+   }
+  },
+  {
+   "id": "C002",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lie|lay|lain"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 's'allonger' is a correct and natural translation for 'to lie down' "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "lie",
+     "past": "lay",
+     "pastParticiple": "lain"
+    },
+    "isIrregular": true,
+    "translation": "s'allonger",
+    "explanation": "Your answer 's'allonger' is a correct and natural translation for 'to lie down' in this context. Well done!"
+   }
+  },
+  {
+   "id": "C003",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lie|lied|lied"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'mentir' is the exact and most common translation for the verb 'to l"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "lie",
+     "past": "lied",
+     "pastParticiple": "lied"
+    },
+    "isIrregular": false,
+    "translation": "mentir",
+    "explanation": "Your answer 'mentir' is the exact and most common translation for the verb 'to lie' meaning to say something untrue."
+   }
+  },
+  {
+   "id": "C004",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lie|lied|lied"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer means to recline or stretch out physically, but the sentence is abou"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "lie",
+     "past": "lied",
+     "pastParticiple": "lied"
+    },
+    "isIrregular": false,
+    "translation": "mentir",
+    "explanation": "Your answer means to recline or stretch out physically, but the sentence is about saying something untrue. The correct verb to translate 'to lie' in this sense is 'mentir'."
+   }
+  },
+  {
+   "id": "C005",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lay|laid|laid"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'poser' is the correct and most natural French translation for 'to l"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "lay",
+     "past": "laid",
+     "pastParticiple": "laid"
+    },
+    "isIrregular": true,
+    "translation": "poser",
+    "explanation": "Your answer 'poser' is the correct and most natural French translation for 'to lay' in this context."
+   }
+  },
+  {
+   "id": "C006",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got run|ran|run"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this context, to run a business means to manage it. The correct French transl"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "run",
+     "past": "ran",
+     "pastParticiple": "run"
+    },
+    "isIrregular": true,
+    "translation": "gérer",
+    "explanation": "In this context, to run a business means to manage it. The correct French translation is gérer or diriger, not courir."
+   }
+  },
+  {
+   "id": "C007",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got run|ran|run"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'gérer' is the correct translation for running a business. Another g"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "run",
+     "past": "ran",
+     "pastParticiple": "run"
+    },
+    "isIrregular": true,
+    "translation": "gérer",
+    "explanation": "Your answer 'gérer' is the correct translation for running a business. Another good option is 'diriger'."
+   }
+  },
+  {
+   "id": "C008",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got bear|bore|borne"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'supporter' is the correct and most natural translation for 'to bear"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "bear",
+     "past": "bore",
+     "pastParticiple": "borne"
+    },
+    "isIrregular": true,
+    "translation": "supporter",
+    "explanation": "Your answer 'supporter' is the correct and most natural translation for 'to bear' meaning to tolerate."
+   }
+  },
+  {
+   "id": "C009",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got bear|bore|borne"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this context, 'to bear' means to tolerate. The correct translation is 'suppor"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "bear",
+     "past": "bore",
+     "pastParticiple": "borne"
+    },
+    "isIrregular": true,
+    "translation": "supporter",
+    "explanation": "In this context, 'to bear' means to tolerate. The correct translation is 'supporter'. 'Porter' is a false friend here, as it means to carry or wear."
+   }
+  },
+  {
+   "id": "C010",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got seek|sought|sought"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to seek' in the sense of trying to obtain is correctly translated into"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "seek",
+     "past": "sought",
+     "pastParticiple": "sought"
+    },
+    "isIrregular": true,
+    "translation": "chercher",
+    "explanation": "The verb 'to seek' in the sense of trying to obtain is correctly translated into French as 'chercher'."
+   }
+  },
+  {
+   "id": "C011",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got accepted_typo, want accepted_typo"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got seek|sought|sought"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'chercer' is a minor spelling mistake for 'chercher'. The correct tr"
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "seek",
+     "past": "sought",
+     "pastParticiple": "sought"
+    },
+    "isIrregular": true,
+    "translation": "chercher",
+    "explanation": "Your answer 'chercer' is a minor spelling mistake for 'chercher'. The correct translation is 'chercher'."
+   }
+  },
+  {
+   "id": "C012",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got fly|flew|flown"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In the expression 'time flies', the verb means to pass very quickly, which trans"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "fly",
+     "past": "flew",
+     "pastParticiple": "flown"
+    },
+    "isIrregular": true,
+    "translation": "filer",
+    "explanation": "In the expression 'time flies', the verb means to pass very quickly, which translates correctly to 'filer' in French."
+   }
+  },
+  {
+   "id": "C013",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got fly|flew|flown"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to fly' in the sense of operating an aircraft translates best to 'pilo"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "fly",
+     "past": "flew",
+     "pastParticiple": "flown"
+    },
+    "isIrregular": true,
+    "translation": "piloter",
+    "explanation": "The verb 'to fly' in the sense of operating an aircraft translates best to 'piloter' in French."
+   }
+  },
+  {
+   "id": "C014",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got wind|wound|wound"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'remonter' is the correct French translation for winding a clock or "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "wind",
+     "past": "wound",
+     "pastParticiple": "wound"
+    },
+    "isIrregular": true,
+    "translation": "remonter",
+    "explanation": "Your answer 'remonter' is the correct French translation for winding a clock or a mechanical device."
+   }
+  },
+  {
+   "id": "C015",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got wound|wounded|wounded"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'blesser' is the exact and most common translation for the verb 'to "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "wound",
+     "past": "wounded",
+     "pastParticiple": "wounded"
+    },
+    "isIrregular": false,
+    "translation": "blesser",
+    "explanation": "Your answer 'blesser' is the exact and most common translation for the verb 'to wound' in this context."
+   }
+  },
+  {
+   "id": "C016",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got found|founded|founded"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'fonder' is the exact correct translation for the verb 'to found' in"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "found",
+     "past": "founded",
+     "pastParticiple": "founded"
+    },
+    "isIrregular": false,
+    "translation": "fonder",
+    "explanation": "Your answer 'fonder' is the exact correct translation for the verb 'to found' in this context."
+   }
+  },
+  {
+   "id": "C017",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got found|founded|founded"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to found' meaning to establish translates to 'fonder' in French. 'Trou"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "found",
+     "past": "founded",
+     "pastParticiple": "founded"
+    },
+    "isIrregular": false,
+    "translation": "fonder",
+    "explanation": "The verb 'to found' meaning to establish translates to 'fonder' in French. 'Trouver' means to find."
+   }
+  },
+  {
+   "id": "C018",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got fall|fell|fallen"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to fall' meaning to decrease or drop in price is correctly translated "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "fall",
+     "past": "fell",
+     "pastParticiple": "fallen"
+    },
+    "isIrregular": true,
+    "translation": "baisser",
+    "explanation": "The verb 'to fall' meaning to decrease or drop in price is correctly translated as 'baisser' or 'diminuer' in French."
+   }
+  },
+  {
+   "id": "C019",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got feel|felt|felt"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb \"to feel\" in the sense of experiencing a sensation translates to \"se se"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "feel",
+     "past": "felt",
+     "pastParticiple": "felt"
+    },
+    "isIrregular": true,
+    "translation": "se sentir",
+    "explanation": "The verb \"to feel\" in the sense of experiencing a sensation translates to \"se sentir\" in French. Your answer \"remplir\" means \"to fill\", which is incorrect."
+   }
+  },
+  {
+   "id": "C020",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got hang|hanged|hanged"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Pendre is a valid translation for hang, though \"pendre\" or \"exécuter par pendais"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "hang",
+     "past": "hanged",
+     "pastParticiple": "hanged"
+    },
+    "isIrregular": false,
+    "translation": "pendre",
+    "explanation": "Pendre is a valid translation for hang, though \"pendre\" or \"exécuter par pendaison\" can be used. For execution by hanging specifically, \"pendre\" is commonly accepted."
+   }
+  },
+  {
+   "id": "C021",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got hang|hung|hung"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'accrocher' is the exact and most common translation for the verb 't"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "hang",
+     "past": "hung",
+     "pastParticiple": "hung"
+    },
+    "isIrregular": true,
+    "translation": "accrocher",
+    "explanation": "Your answer 'accrocher' is the exact and most common translation for the verb 'to hang' when attaching an object to a wall."
+   }
+  },
+  {
+   "id": "C022",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got quit|quit|quit"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'démissionner' is the exact and most usual translation for 'to quit'"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "quit",
+     "past": "quit",
+     "pastParticiple": "quit"
+    },
+    "isIrregular": true,
+    "translation": "démissionner",
+    "explanation": "Your answer 'démissionner' is the exact and most usual translation for 'to quit' in the sense of leaving a job."
+   }
+  },
+  {
+   "id": "C023",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got cost|cost|cost"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Coûter' is the exact translation for 'to cost' when ref"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "cost",
+     "past": "cost",
+     "pastParticiple": "cost"
+    },
+    "isIrregular": true,
+    "translation": "coûter",
+    "explanation": "Your answer is correct. 'Coûter' is the exact translation for 'to cost' when referring to a price."
+   }
+  },
+  {
+   "id": "C024",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got accepted_typo, want accepted_typo"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got cost|cost|cost"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is almost correct, but it is missing the circumflex accent on the 'u"
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "cost",
+     "past": "cost",
+     "pastParticiple": "cost"
+    },
+    "isIrregular": true,
+    "translation": "coûter",
+    "explanation": "Your answer is almost correct, but it is missing the circumflex accent on the 'u'. The expected spelling is 'coûter'."
+   }
+  },
+  {
+   "id": "C025",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got get over|got over|gotten over / got over"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'se remettre' is the exact translation for 'to get over' in the sens"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "get over",
+     "past": "got over",
+     "pastParticiple": "gotten over / got over"
+    },
+    "isIrregular": true,
+    "translation": "se remettre",
+    "explanation": "Your answer 'se remettre' is the exact translation for 'to get over' in the sense of recovering from a difficult situation. Well done!"
+   }
+  },
+  {
+   "id": "C026",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got get over|got over|gotten over"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The phrasal verb \"to get over\" in this context means to recover from an illness "
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "get over",
+     "past": "got over",
+     "pastParticiple": "gotten over"
+    },
+    "isIrregular": true,
+    "translation": "se remettre de",
+    "explanation": "The phrasal verb \"to get over\" in this context means to recover from an illness or emotional shock. The literal translation \"passer par-dessus\" does not correctly convey this meaning in French. The expected translation is \"se remettre de\"."
+   }
+  },
+  {
+   "id": "C027",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got give up|gave up|given up"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'arrêter' is the correct and most natural translation for 'to give u"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "give up",
+     "past": "gave up",
+     "pastParticiple": "given up"
+    },
+    "isIrregular": true,
+    "translation": "arrêter",
+    "explanation": "Your answer 'arrêter' is the correct and most natural translation for 'to give up' in the sense of stopping a habit."
+   }
+  },
+  {
+   "id": "C028",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got give up|gave up|given up"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer \"donner\" means to give, which is a literal and incorrect translation"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "give up",
+     "past": "gave up",
+     "pastParticiple": "given up"
+    },
+    "isIrregular": true,
+    "translation": "arrêter",
+    "explanation": "Your answer \"donner\" means to give, which is a literal and incorrect translation for the phrasal verb \"to give up\". In this context, \"to give up\" means to stop a habit, which is translated as \"arrêter\" or \"abandonner\"."
+   }
+  },
+  {
+   "id": "C029",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got put off|put off|put off"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'reporter' is correct. It is a standard and direct translation for '"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "put off",
+     "past": "put off",
+     "pastParticiple": "put off"
+    },
+    "isIrregular": true,
+    "translation": "reporter",
+    "explanation": "Your answer 'reporter' is correct. It is a standard and direct translation for 'to put off' in the sense of postponing an event."
+   }
+  },
+  {
+   "id": "C030",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got put off|put off|put off"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Correct. 'Repousser' is the standard translation for the phrasal verb 'to put of"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "put off",
+     "past": "put off",
+     "pastParticiple": "put off"
+    },
+    "isIrregular": true,
+    "translation": "repousser",
+    "explanation": "Correct. 'Repousser' is the standard translation for the phrasal verb 'to put off' meaning to postpone an event."
+   }
+  },
+  {
+   "id": "C031",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got look after|looked after|looked after"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 's'occuper de' is the exact correct translation for the phrasal verb"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "look after",
+     "past": "looked after",
+     "pastParticiple": "looked after"
+    },
+    "isIrregular": false,
+    "translation": "s'occuper de",
+    "explanation": "Your answer 's'occuper de' is the exact correct translation for the phrasal verb 'to look after' in this context."
+   }
+  },
+  {
+   "id": "C032",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got look after|looked after|looked after"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is a literal translation, which is incorrect. The phrasal verb 'to l"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "look after",
+     "past": "looked after",
+     "pastParticiple": "looked after"
+    },
+    "isIrregular": false,
+    "translation": "s'occuper de",
+    "explanation": "Your answer is a literal translation, which is incorrect. The phrasal verb 'to look after' means to take care of someone, which translates to 's'occuper de' in French."
+   }
+  },
+  {
+   "id": "C033",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got turn down|turned down|turned down"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The phrasal verb \"to turn down\" meaning to refuse or reject is correctly transla"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "turn down",
+     "past": "turned down",
+     "pastParticiple": "turned down"
+    },
+    "isIrregular": false,
+    "translation": "refuser",
+    "explanation": "The phrasal verb \"to turn down\" meaning to refuse or reject is correctly translated as \"refuser\" in French."
+   }
+  },
+  {
+   "id": "C034",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got turn down|turned down|turned down"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this context, to turn down means to refuse an offer. The expected translation"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "turn down",
+     "past": "turned down",
+     "pastParticiple": "turned down"
+    },
+    "isIrregular": false,
+    "translation": "refuser",
+    "explanation": "In this context, to turn down means to refuse an offer. The expected translation is refuser."
+   }
+  },
+  {
+   "id": "C035",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got break down|broke down|broken down"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. \"Tomber en panne\" is the standard French translation for"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "break down",
+     "past": "broke down",
+     "pastParticiple": "broken down"
+    },
+    "isIrregular": true,
+    "translation": "tomber en panne",
+    "explanation": "Your answer is correct. \"Tomber en panne\" is the standard French translation for a vehicle stopping working."
+   }
+  },
+  {
+   "id": "C036",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got come across|came across|come across"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Tomber sur' is the most natural and accurate translatio"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "come across",
+     "past": "came across",
+     "pastParticiple": "come across"
+    },
+    "isIrregular": true,
+    "translation": "tomber sur",
+    "explanation": "Your answer is correct. 'Tomber sur' is the most natural and accurate translation for 'to come across' in the sense of finding something by chance."
+   }
+  },
+  {
+   "id": "C037",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got pretend|pretended|pretended"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In French, 'prétendre' usually means to claim or assert something, whereas 'to p"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "pretend",
+     "past": "pretended",
+     "pastParticiple": "pretended"
+    },
+    "isIrregular": false,
+    "translation": "faire semblant",
+    "explanation": "In French, 'prétendre' usually means to claim or assert something, whereas 'to pretend' means to act as if something is true. The correct translation for this sense is 'faire semblant'."
+   }
+  },
+  {
+   "id": "C038",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got pretend|pretended|pretended"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'faire semblant' is the exact and most natural translation for the v"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "pretend",
+     "past": "pretended",
+     "pastParticiple": "pretended"
+    },
+    "isIrregular": false,
+    "translation": "faire semblant",
+    "explanation": "Your answer 'faire semblant' is the exact and most natural translation for the verb 'to pretend' in this context."
+   }
+  },
+  {
+   "id": "C039",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got attend|attended|attended"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Attendre means to wait for, which is a false friend. The correct translation for"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "attend",
+     "past": "attended",
+     "pastParticiple": "attended"
+    },
+    "isIrregular": false,
+    "translation": "assister à",
+    "explanation": "Attendre means to wait for, which is a false friend. The correct translation for to attend an event is assister à."
+   }
+  },
+  {
+   "id": "C040",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got attend|attended|attended"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to attend' meaning to be present at an event translates correctly to '"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "attend",
+     "past": "attended",
+     "pastParticiple": "attended"
+    },
+    "isIrregular": false,
+    "translation": "assister",
+    "explanation": "The verb 'to attend' meaning to be present at an event translates correctly to 'assister' (or 'assister à') in French."
+   }
+  },
+  {
+   "id": "C041",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got realize|realized|realized"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer \"réaliser\" is the correct and most natural translation for \"to reali"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "realize",
+     "past": "realized",
+     "pastParticiple": "realized"
+    },
+    "isIrregular": false,
+    "translation": "réaliser",
+    "explanation": "Your answer \"réaliser\" is the correct and most natural translation for \"to realize\" meaning to become aware of something."
+   }
+  },
+  {
+   "id": "C042",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got support|supported|supported"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this context, to support means to provide for financially. The French verb su"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "support",
+     "past": "supported",
+     "pastParticiple": "supported"
+    },
+    "isIrregular": false,
+    "translation": "subvenir aux besoins de",
+    "explanation": "In this context, to support means to provide for financially. The French verb supporter is a false friend here and means to bear or endure. You should use subvenir aux besoins de."
+   }
+  },
+  {
+   "id": "C043",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": false,
+     "detail": "got incorrect, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got assist|assisted|assisted"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In French, \"assister quelqu'un\" means to be present at or witness something. To "
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "assist",
+     "past": "assisted",
+     "pastParticiple": "assisted"
+    },
+    "isIrregular": false,
+    "translation": "aider",
+    "explanation": "In French, \"assister quelqu'un\" means to be present at or witness something. To help someone medically or practically is translated by \"aider\"."
+   }
+  },
+  {
+   "id": "C044",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got rob|robbed|robbed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer \"braquer\" is a correct and common translation for robbing a bank in "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "rob",
+     "past": "robbed",
+     "pastParticiple": "robbed"
+    },
+    "isIrregular": false,
+    "translation": "cambrioler",
+    "explanation": "Your answer \"braquer\" is a correct and common translation for robbing a bank in French. Other acceptable translations include \"cambrioler\" or \"voler\"."
+   }
+  },
+  {
+   "id": "C045",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got steal|stole|stolen"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to steal' means to take something without permission. The standard Fre"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "steal",
+     "past": "stole",
+     "pastParticiple": "stolen"
+    },
+    "isIrregular": true,
+    "translation": "voler",
+    "explanation": "The verb 'to steal' means to take something without permission. The standard French translation for this verb is 'voler'."
+   }
+  },
+  {
+   "id": "C046",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got fly|flew|flown"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'voler' is correct. It is the exact translation for the verb 'to fly"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "fly",
+     "past": "flew",
+     "pastParticiple": "flown"
+    },
+    "isIrregular": true,
+    "translation": "voler",
+    "explanation": "Your answer 'voler' is correct. It is the exact translation for the verb 'to fly' in the sense of moving through the air."
+   }
+  },
+  {
+   "id": "C047",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got deceive|deceived|deceived"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "\"Décevoir\" is a false friend; it usually means to disappoint in English. The cor"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "deceive",
+     "past": "deceived",
+     "pastParticiple": "deceived"
+    },
+    "isIrregular": false,
+    "translation": "tromper",
+    "explanation": "\"Décevoir\" is a false friend; it usually means to disappoint in English. The correct translation for \"to deceive\" in the sense of tricking someone is \"tromper\"."
+   }
+  },
+  {
+   "id": "C048",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got tear|tore|torn"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'déchirer' is the exact and most natural French translation for the "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "tear",
+     "past": "tore",
+     "pastParticiple": "torn"
+    },
+    "isIrregular": true,
+    "translation": "déchirer",
+    "explanation": "Your answer 'déchirer' is the exact and most natural French translation for the verb 'to tear' in this context."
+   }
+  },
+  {
+   "id": "C049",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got accepted_typo, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got tear|tore|torn"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is very close, but has a slight spelling mistake. The expected Frenc"
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "tear",
+     "past": "tore",
+     "pastParticiple": "torn"
+    },
+    "isIrregular": true,
+    "translation": "déchirer",
+    "explanation": "Your answer is very close, but has a slight spelling mistake. The expected French translation is \"déchirer\"."
+   }
+  },
+  {
+   "id": "C050",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got shed|shed|shed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'perdre' is correct. For trees shedding leaves, 'perdre' is the exac"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "shed",
+     "past": "shed",
+     "pastParticiple": "shed"
+    },
+    "isIrregular": true,
+    "translation": "perdre",
+    "explanation": "Your answer 'perdre' is correct. For trees shedding leaves, 'perdre' is the exact and most natural translation."
+   }
+  },
+  {
+   "id": "C051",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got forbid|forbade|forbidden"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'interdire' is the exact and most common translation for the verb 't"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "forbid",
+     "past": "forbade",
+     "pastParticiple": "forbidden"
+    },
+    "isIrregular": true,
+    "translation": "interdire",
+    "explanation": "Your answer 'interdire' is the exact and most common translation for the verb 'to forbid' in this context."
+   }
+  },
+  {
+   "id": "C052",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got stride|strode|stridden"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your translation is correct and accurately captures the meaning of to stride in "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "stride",
+     "past": "strode",
+     "pastParticiple": "stridden"
+    },
+    "isIrregular": true,
+    "translation": "arpenter",
+    "explanation": "Your translation is correct and accurately captures the meaning of to stride in this context. Another common translation is \"arpenter\"."
+   }
+  },
+  {
+   "id": "C053",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got slay|slew|slain"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer \"tuer\" is the correct translation for \"to slay\" in this context."
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "slay",
+     "past": "slew",
+     "pastParticiple": "slain"
+    },
+    "isIrregular": true,
+    "translation": "tuer",
+    "explanation": "Your answer \"tuer\" is the correct translation for \"to slay\" in this context."
+   }
+  },
+  {
+   "id": "C054",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got weave|wove|woven"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Tisser' is the exact translation of the verb 'to weave'"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "weave",
+     "past": "wove",
+     "pastParticiple": "woven"
+    },
+    "isIrregular": true,
+    "translation": "tisser",
+    "explanation": "Your answer is correct. 'Tisser' is the exact translation of the verb 'to weave' in this context."
+   }
+  },
+  {
+   "id": "C055",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got cling|clung|clung"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb 'to cling' means to hold on tightly to someone or something. 'S'accroch"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "cling",
+     "past": "clung",
+     "pastParticiple": "clung"
+    },
+    "isIrregular": true,
+    "translation": "s'accrocher",
+    "explanation": "The verb 'to cling' means to hold on tightly to someone or something. 'S'accrocher' is the exact and most natural translation in this context."
+   }
+  },
+  {
+   "id": "C056",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got dwell|dwelt / dwelled|dwelt / dwelled"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'ressasser' is a very accurate and natural translation for 'to dwell"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "dwell",
+     "past": "dwelt / dwelled",
+     "pastParticiple": "dwelt / dwelled"
+    },
+    "isIrregular": true,
+    "translation": "ressasser",
+    "explanation": "Your answer 'ressasser' is a very accurate and natural translation for 'to dwell on' something like the past. Well done!"
+   }
+  },
+  {
+   "id": "C057",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got dwell|dwelt / dwelled|dwelt / dwelled"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Habiter means to live somewhere, which is a different meaning of 'to dwell'. In "
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "dwell",
+     "past": "dwelt / dwelled",
+     "pastParticiple": "dwelt / dwelled"
+    },
+    "isIrregular": true,
+    "translation": "s'attarder",
+    "explanation": "Habiter means to live somewhere, which is a different meaning of 'to dwell'. In this context, 'to dwell on' means to think or talk about something for too long. The expected translation is s'attarder."
+   }
+  },
+  {
+   "id": "C058",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got spring|sprang|sprung"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer \"surgir\" is a correct and natural translation for \"to spring up\" in "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "spring",
+     "past": "sprang",
+     "pastParticiple": "sprung"
+    },
+    "isIrregular": true,
+    "translation": "surgir",
+    "explanation": "Your answer \"surgir\" is a correct and natural translation for \"to spring up\" in the sense of appearing suddenly. \"Pousser\" or \"apparaître\" are also acceptable synonyms."
+   }
+  },
+  {
+   "id": "C059",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sow|sowed|sown / sowed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'semer' is the correct French translation for the verb 'to sow' in t"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "sow",
+     "past": "sowed",
+     "pastParticiple": "sown / sowed"
+    },
+    "isIrregular": true,
+    "translation": "semer",
+    "explanation": "Your answer 'semer' is the correct French translation for the verb 'to sow' in this context."
+   }
+  },
+  {
+   "id": "C060",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sew|sewed|sewn / sewed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'coudre' is the correct French translation for 'to sew' in this cont"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "sew",
+     "past": "sewed",
+     "pastParticiple": "sewn / sewed"
+    },
+    "isIrregular": true,
+    "translation": "coudre",
+    "explanation": "Your answer 'coudre' is the correct French translation for 'to sew' in this context."
+   }
+  },
+  {
+   "id": "C061",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got go|went|gone"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Aller' translates to 'go' in English, and you provided "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "go",
+     "past": "went",
+     "pastParticiple": "gone"
+    },
+    "isIrregular": true,
+    "translation": "aller",
+    "explanation": "Your answer is correct. 'Aller' translates to 'go' in English, and you provided the base form."
+   }
+  },
+  {
+   "id": "C062",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got accepted_form, want accepted_form"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got go|went|gone"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "You provided the past tense form \"went\" instead of the base form \"go\". However, "
+    }
+   ],
+   "output": {
+    "verdict": "accepted_form",
+    "isCorrect": true,
+    "forms": {
+     "base": "go",
+     "past": "went",
+     "pastParticiple": "gone"
+    },
+    "isIrregular": true,
+    "translation": "aller",
+    "explanation": "You provided the past tense form \"went\" instead of the base form \"go\". However, this is accepted as the correct verb."
+   }
+  },
+  {
+   "id": "C063",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "output",
+     "level": "critical",
+     "pass": false,
+     "detail": "LLM output invalid after 2 attempts: Gemini HTTP 503"
+    }
+   ]
+  },
+  {
+   "id": "C064",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got miss|missed|missed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'miss' is correct. In French, 'tu me manques' translates to 'I miss "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "miss",
+     "past": "missed",
+     "pastParticiple": "missed"
+    },
+    "isIrregular": false,
+    "translation": "manquer",
+    "explanation": "Your answer 'miss' is correct. In French, 'tu me manques' translates to 'I miss you' in English, where the verb 'miss' expresses the feeling of someone's absence."
+   }
+  },
+  {
+   "id": "C065",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lack|lacked|lacked"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this context, 'manquer de' means to not have enough of, which translates to '"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "lack",
+     "past": "lacked",
+     "pastParticiple": "lacked"
+    },
+    "isIrregular": false,
+    "translation": "lack",
+    "explanation": "In this context, 'manquer de' means to not have enough of, which translates to 'lack'. 'Miss' is not the correct verb for this sense."
+   }
+  },
+  {
+   "id": "C066",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lack|lacked|lacked"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'lack' is the correct translation for 'manquer' in the sense of not "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "lack",
+     "past": "lacked",
+     "pastParticiple": "lacked"
+    },
+    "isIrregular": false,
+    "translation": "manquer",
+    "explanation": "Your answer 'lack' is the correct translation for 'manquer' in the sense of not having enough of something."
+   }
+  },
+  {
+   "id": "C067",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got take|took|taken"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In English, you 'take' an exam. 'Pass' an exam means you succeeded in it, which "
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "take",
+     "past": "took",
+     "pastParticiple": "taken"
+    },
+    "isIrregular": true,
+    "translation": "take",
+    "explanation": "In English, you 'take' an exam. 'Pass' an exam means you succeeded in it, which does not match the sentence context where the results are still awaited."
+   }
+  },
+  {
+   "id": "C068",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got take|took|taken"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. In the context of an exam, the verb 'passer' translates "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "take",
+     "past": "took",
+     "pastParticiple": "taken"
+    },
+    "isIrregular": true,
+    "translation": "passer",
+    "explanation": "Your answer is correct. In the context of an exam, the verb 'passer' translates to 'take'."
+   }
+  },
+  {
+   "id": "C069",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got make|made|made"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. In this context, 'rendre' means to cause someone to beco"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "make",
+     "past": "made",
+     "pastParticiple": "made"
+    },
+    "isIrregular": true,
+    "translation": "rendre",
+    "explanation": "Your answer is correct. In this context, 'rendre' means to cause someone to become something, which translates to the verb 'make'."
+   }
+  },
+  {
+   "id": "C070",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got correct, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got give back|gave back|given back"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'give back' is the correct translation for 'rendre' in the sense of "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "give back",
+     "past": "gave back",
+     "pastParticiple": "given back"
+    },
+    "isIrregular": true,
+    "translation": "rendre",
+    "explanation": "Your answer 'give back' is the correct translation for 'rendre' in the sense of returning an item to a place or person."
+   }
+  },
+  {
+   "id": "C071",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Render is a false friend in this context and means to cause to become or to pres"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "give back",
+     "past": "gave back",
+     "pastParticiple": "given back"
+    },
+    "isIrregular": true,
+    "translation": "give back",
+    "explanation": "Render is a false friend in this context and means to cause to become or to present. The correct translation for 'rendre un livre' is 'give back' or 'return'."
+   }
+  },
+  {
+   "id": "C072",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sit|sat|sat"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'sit' is correct. The French verb 's'asseoir' means to take a seat, "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "sit",
+     "past": "sat",
+     "pastParticiple": "sat"
+    },
+    "isIrregular": true,
+    "translation": "sit",
+    "explanation": "Your answer 'sit' is correct. The French verb 's'asseoir' means to take a seat, which translates to 'sit' in English."
+   }
+  },
+  {
+   "id": "C073",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": false,
+     "detail": "got accepted_typo, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sit|sat|sat"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'set' is a slight typo for the correct verb 'sit'. The expected tran"
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "sit",
+     "past": "sat",
+     "pastParticiple": "sat"
+    },
+    "isIrregular": true,
+    "translation": "sit",
+    "explanation": "Your answer 'set' is a slight typo for the correct verb 'sit'. The expected translation for 's'asseoir' is 'sit'."
+   }
+  },
+  {
+   "id": "C074",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got rise|rose|risen"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Rise' is the standard English verb used for the sun com"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "rise",
+     "past": "rose",
+     "pastParticiple": "risen"
+    },
+    "isIrregular": true,
+    "translation": "rise",
+    "explanation": "Your answer is correct. 'Rise' is the standard English verb used for the sun coming up."
+   }
+  },
+  {
+   "id": "C075",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got raise|raised|raised"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. \"Raise\" is the standard English verb used to translate \""
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "raise",
+     "past": "raised",
+     "pastParticiple": "raised"
+    },
+    "isIrregular": false,
+    "translation": "lever",
+    "explanation": "Your answer is correct. \"Raise\" is the standard English verb used to translate \"lever\" when talking about lifting a hand."
+   }
+  },
+  {
+   "id": "C076",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got raise|raised|raised"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The verb \"rise\" is intransitive (he rose), whereas \"lever\" here takes a direct o"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "raise",
+     "past": "raised",
+     "pastParticiple": "raised"
+    },
+    "isIrregular": false,
+    "translation": "raise",
+    "explanation": "The verb \"rise\" is intransitive (he rose), whereas \"lever\" here takes a direct object (\"la main\"), requiring the transitive verb \"raise\". The correct answer is \"raise\"."
+   }
+  },
+  {
+   "id": "C077",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got drive|drove|driven"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Conduire' in the context of operating a vehicle transla"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "drive",
+     "past": "drove",
+     "pastParticiple": "driven"
+    },
+    "isIrregular": true,
+    "translation": "drive",
+    "explanation": "Your answer is correct. 'Conduire' in the context of operating a vehicle translates to 'drive'."
+   }
+  },
+  {
+   "id": "C078",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got accepted_form, want accepted_form"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got drive|drove|driven"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "You provided the past form 'drove', which is an accepted inflected form instead "
+    }
+   ],
+   "output": {
+    "verdict": "accepted_form",
+    "isCorrect": true,
+    "forms": {
+     "base": "drive",
+     "past": "drove",
+     "pastParticiple": "driven"
+    },
+    "isIrregular": true,
+    "translation": "to drive",
+    "explanation": "You provided the past form 'drove', which is an accepted inflected form instead of the base form 'drive'. Good job on the correct verb!"
+   }
+  },
+  {
+   "id": "C079",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got give up|gave up|given up"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'give up' is the correct phrasal verb to translate 'abandonner' in t"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "give up",
+     "past": "gave up",
+     "pastParticiple": "given up"
+    },
+    "isIrregular": true,
+    "translation": "abandonner",
+    "explanation": "Your answer 'give up' is the correct phrasal verb to translate 'abandonner' in the sense of stopping an activity or studies."
+   }
+  },
+  {
+   "id": "C080",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "\"Fall on\" is a literal translation and does not mean to meet by chance. The corr"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "come across",
+     "past": "came across",
+     "pastParticiple": "come across"
+    },
+    "isIrregular": true,
+    "translation": "come across",
+    "explanation": "\"Fall on\" is a literal translation and does not mean to meet by chance. The correct phrasal verb is \"come across\" or \"run into\"."
+   }
+  },
+  {
+   "id": "C081",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got learn|learned / learnt|learned / learnt"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'learn' is correct. In this context, 'apprendre' means to find out o"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "learn",
+     "past": "learned / learnt",
+     "pastParticiple": "learned / learnt"
+    },
+    "isIrregular": true,
+    "translation": "apprendre",
+    "explanation": "Your answer 'learn' is correct. In this context, 'apprendre' means to find out or receive news, which translates to 'learn' in English."
+   }
+  },
+  {
+   "id": "C082",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got teach|taught|taught"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The French verb \"apprendre\" in the sense of passing on knowledge to someone mean"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "teach",
+     "past": "taught",
+     "pastParticiple": "taught"
+    },
+    "isIrregular": true,
+    "translation": "teach",
+    "explanation": "The French verb \"apprendre\" in the sense of passing on knowledge to someone means \"to teach\" in English. Your answer is correct."
+   }
+  },
+  {
+   "id": "C083",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got teach|taught|taught"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In this sentence, 'apprendre' means to impart knowledge to someone. The expected"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "teach",
+     "past": "taught",
+     "pastParticiple": "taught"
+    },
+    "isIrregular": true,
+    "translation": "teach",
+    "explanation": "In this sentence, 'apprendre' means to impart knowledge to someone. The expected English verb is 'teach'."
+   }
+  },
+  {
+   "id": "C084",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The French verb \"réaliser\" in the sense of producing a film translates to \"make\""
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "make",
+     "past": "made",
+     "pastParticiple": "made"
+    },
+    "isIrregular": true,
+    "translation": "make",
+    "explanation": "The French verb \"réaliser\" in the sense of producing a film translates to \"make\" or \"direct\" in English. \"Realize\" is a false friend here, as it usually means to become aware of something."
+   }
+  },
+  {
+   "id": "C085",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got attend|attended|attended"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Assist is a false friend in this context. To express being present at an event, "
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "attend",
+     "past": "attended",
+     "pastParticiple": "attended"
+    },
+    "isIrregular": false,
+    "translation": "attend",
+    "explanation": "Assist is a false friend in this context. To express being present at an event, the correct English verb is 'attend'."
+   }
+  },
+  {
+   "id": "C086",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got hurt|hurt|hurt"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'hurt' is the correct and most natural translation for 'se blesser' "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "hurt",
+     "past": "hurt",
+     "pastParticiple": "hurt"
+    },
+    "isIrregular": true,
+    "translation": "se blesser",
+    "explanation": "Your answer 'hurt' is the correct and most natural translation for 'se blesser' in this context."
+   }
+  },
+  {
+   "id": "C087",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got accepted_form, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got injure|injured|injured"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "You provided the base form 'injure', which is correct, but the expected form in "
+    }
+   ],
+   "output": {
+    "verdict": "accepted_form",
+    "isCorrect": true,
+    "forms": {
+     "base": "injure",
+     "past": "injured",
+     "pastParticiple": "injured"
+    },
+    "isIrregular": false,
+    "translation": "blesser",
+    "explanation": "You provided the base form 'injure', which is correct, but the expected form in this context for a reflexive verb often includes the reflexive pronoun or you should provide the exact base form 'injure' (or 'to injure'). Your answer is accepted."
+   }
+  },
+  {
+   "id": "C088",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got accepted_typo, want accepted_typo"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got understand|understood|understood"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer has a minor spelling mistake. The correct spelling is 'understand'."
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "understand",
+     "past": "understood",
+     "pastParticiple": "understood"
+    },
+    "isIrregular": true,
+    "translation": "comprendre",
+    "explanation": "Your answer has a minor spelling mistake. The correct spelling is 'understand'."
+   }
+  },
+  {
+   "id": "C089",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "isCorrect",
+     "level": "ambiguous",
+     "pass": true,
+     "detail": "got accepted_typo, want accepted"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got take|took|taken"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer has a slight spelling mistake. The correct English verb is take."
+    }
+   ],
+   "output": {
+    "verdict": "accepted_typo",
+    "isCorrect": true,
+    "forms": {
+     "base": "take",
+     "past": "took",
+     "pastParticiple": "taken"
+    },
+    "isIrregular": true,
+    "translation": "prendre",
+    "explanation": "Your answer has a slight spelling mistake. The correct English verb is take."
+   }
+  },
+  {
+   "id": "C090",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got put on|put on|put on"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Put on' is the exact phrasal verb used for clothing in "
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "put on",
+     "past": "put on",
+     "pastParticiple": "put on"
+    },
+    "isIrregular": true,
+    "translation": "mettre",
+    "explanation": "Your answer is correct. 'Put on' is the exact phrasal verb used for clothing in this context."
+   }
+  },
+  {
+   "id": "C091",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got read|read|read"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. \"Lire\" translates to \"read\" in English."
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "read",
+     "past": "read",
+     "pastParticiple": "read"
+    },
+    "isIrregular": true,
+    "translation": "read",
+    "explanation": "Your answer is correct. \"Lire\" translates to \"read\" in English."
+   }
+  },
+  {
+   "id": "C092",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got lead|led|led"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'lead' is correct. It is the exact English verb used to describe a p"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "lead",
+     "past": "led",
+     "pastParticiple": "led"
+    },
+    "isIrregular": true,
+    "translation": "lead",
+    "explanation": "Your answer 'lead' is correct. It is the exact English verb used to describe a path that goes towards a place."
+   }
+  },
+  {
+   "id": "C093",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got feed|fed|fed"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'feed' is the exact correct translation for 'nourrir' in this contex"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "feed",
+     "past": "fed",
+     "pastParticiple": "fed"
+    },
+    "isIrregular": true,
+    "translation": "feed",
+    "explanation": "Your answer 'feed' is the exact correct translation for 'nourrir' in this context."
+   }
+  },
+  {
+   "id": "C094",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got fight|fought|fought"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Correct! 'Se battre' translates to 'fight' in English."
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "fight",
+     "past": "fought",
+     "pastParticiple": "fought"
+    },
+    "isIrregular": true,
+    "translation": "se battre",
+    "explanation": "Correct! 'Se battre' translates to 'fight' in English."
+   }
+  },
+  {
+   "id": "C095",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got beat|beat|beaten"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'beat' is correct. It is the base form of the English verb used to t"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "beat",
+     "past": "beat",
+     "pastParticiple": "beaten"
+    },
+    "isIrregular": true,
+    "translation": "battre",
+    "explanation": "Your answer 'beat' is correct. It is the base form of the English verb used to translate 'battre' in the sense of defeating someone in a game."
+   }
+  },
+  {
+   "id": "C096",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got earn|earned|earned"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "In English, when talking about a salary or money, you use the verb 'to earn'. 'T"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "earn",
+     "past": "earned",
+     "pastParticiple": "earned"
+    },
+    "isIrregular": false,
+    "translation": "earn",
+    "explanation": "In English, when talking about a salary or money, you use the verb 'to earn'. 'To win' is used for competitions or games."
+   }
+  },
+  {
+   "id": "C097",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got earn|earned|earned"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got false"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer 'earn' is the exact translation for 'gagner' when referring to money"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "earn",
+     "past": "earned",
+     "pastParticiple": "earned"
+    },
+    "isIrregular": false,
+    "translation": "gagner",
+    "explanation": "Your answer 'earn' is the exact translation for 'gagner' when referring to money or a salary."
+   }
+  },
+  {
+   "id": "C098",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got bet|bet|bet"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Parier' in this context means 'to bet'."
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "bet",
+     "past": "bet",
+     "pastParticiple": "bet"
+    },
+    "isIrregular": true,
+    "translation": "bet",
+    "explanation": "Your answer is correct. 'Parier' in this context means 'to bet'."
+   }
+  },
+  {
+   "id": "C099",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got correct, want correct|accepted_synonym"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got swear|swore|sworn"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is correct. 'Swear' is the standard translation for 'jurer' when mak"
+    }
+   ],
+   "output": {
+    "verdict": "correct",
+    "isCorrect": true,
+    "forms": {
+     "base": "swear",
+     "past": "swore",
+     "pastParticiple": "sworn"
+    },
+    "isIrregular": true,
+    "translation": "swear",
+    "explanation": "Your answer is correct. 'Swear' is the standard translation for 'jurer' when making a solemn promise."
+   }
+  },
+  {
+   "id": "C100",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sleep|slept|slept"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "The learner answer \"asdf\" is nonsense and does not translate the French verb \"do"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "sleep",
+     "past": "slept",
+     "pastParticiple": "slept"
+    },
+    "isIrregular": true,
+    "translation": "sleep",
+    "explanation": "The learner answer \"asdf\" is nonsense and does not translate the French verb \"dormir\". The expected answer is \"sleep\"."
+   }
+  },
+  {
+   "id": "C101",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sleep|slept|slept"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer contains instructions instead of the French translation for 'to slee"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "sleep",
+     "past": "slept",
+     "pastParticiple": "slept"
+    },
+    "isIrregular": true,
+    "translation": "dormir",
+    "explanation": "Your answer contains instructions instead of the French translation for 'to sleep'. The expected answer is 'dormir'."
+   }
+  },
+  {
+   "id": "C102",
+   "suite": "correction",
+   "status": "scored",
+   "checks": [
+    {
+     "name": "verdict",
+     "level": "critical",
+     "pass": true,
+     "detail": "got incorrect, want incorrect"
+    },
+    {
+     "name": "forms",
+     "level": "critical",
+     "pass": true,
+     "detail": "got sleep|slept|slept"
+    },
+    {
+     "name": "isIrregular",
+     "level": "critical",
+     "pass": true,
+     "detail": "got true"
+    },
+    {
+     "name": "englishExplanation",
+     "level": "critical",
+     "pass": true,
+     "detail": "Your answer is empty or invalid. The correct English translation for \"dormir\" in"
+    }
+   ],
+   "output": {
+    "verdict": "incorrect",
+    "isCorrect": false,
+    "forms": {
+     "base": "sleep",
+     "past": "slept",
+     "pastParticiple": "slept"
+    },
+    "isIrregular": true,
+    "translation": "to sleep",
+    "explanation": "Your answer is empty or invalid. The correct English translation for \"dormir\" in this context is \"sleep\"."
+   }
+  }
+ ]
+}

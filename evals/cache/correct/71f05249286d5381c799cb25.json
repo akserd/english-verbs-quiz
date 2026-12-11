@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:52:45.019Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "quit",
+   "past": "quit",
+   "pastParticiple": "quit"
+  },
+  "isIrregular": true,
+  "translation": "démissionner",
+  "explanation": "Your answer 'démissionner' is the exact and most usual translation for 'to quit' in the sense of leaving a job."
+ }
+}

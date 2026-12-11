@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:50:37.356Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "lay",
+   "past": "laid",
+   "pastParticiple": "laid"
+  },
+  "isIrregular": true,
+  "translation": "poser",
+  "explanation": "Your answer 'poser' is the correct and most natural French translation for 'to lay' in this context."
+ }
+}

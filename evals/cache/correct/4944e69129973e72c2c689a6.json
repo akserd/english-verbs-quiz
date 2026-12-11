@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:59:07.821Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "raise",
+   "past": "raised",
+   "pastParticiple": "raised"
+  },
+  "isIrregular": false,
+  "translation": "raise",
+  "explanation": "The verb \"rise\" is intransitive (he rose), whereas \"lever\" here takes a direct object (\"la main\"), requiring the transitive verb \"raise\". The correct answer is \"raise\"."
+ }
+}

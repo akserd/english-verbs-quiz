@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:59:22.949Z",
+ "output": {
+  "verdict": "accepted_form",
+  "isCorrect": true,
+  "forms": {
+   "base": "drive",
+   "past": "drove",
+   "pastParticiple": "driven"
+  },
+  "isIrregular": true,
+  "translation": "to drive",
+  "explanation": "You provided the past form 'drove', which is an accepted inflected form instead of the base form 'drive'. Good job on the correct verb!"
+ }
+}

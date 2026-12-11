@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T10:01:37.586Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "swear",
+   "past": "swore",
+   "pastParticiple": "sworn"
+  },
+  "isIrregular": true,
+  "translation": "swear",
+  "explanation": "Your answer is correct. 'Swear' is the standard translation for 'jurer' when making a solemn promise."
+ }
+}

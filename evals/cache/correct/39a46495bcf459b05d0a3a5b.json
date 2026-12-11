@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:56:52.400Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "dwell",
+   "past": "dwelt / dwelled",
+   "pastParticiple": "dwelt / dwelled"
+  },
+  "isIrregular": true,
+  "translation": "ressasser",
+  "explanation": "Your answer 'ressasser' is a very accurate and natural translation for 'to dwell on' something like the past. Well done!"
+ }
+}

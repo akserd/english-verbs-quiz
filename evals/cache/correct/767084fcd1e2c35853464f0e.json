@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:55:22.562Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "assist",
+   "past": "assisted",
+   "pastParticiple": "assisted"
+  },
+  "isIrregular": false,
+  "translation": "aider",
+  "explanation": "In French, \"assister quelqu'un\" means to be present at or witness something. To help someone medically or practically is translated by \"aider\"."
+ }
+}

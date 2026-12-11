@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:58:30.063Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "make",
+   "past": "made",
+   "pastParticiple": "made"
+  },
+  "isIrregular": true,
+  "translation": "rendre",
+  "explanation": "Your answer is correct. In this context, 'rendre' means to cause someone to become something, which translates to the verb 'make'."
+ }
+}

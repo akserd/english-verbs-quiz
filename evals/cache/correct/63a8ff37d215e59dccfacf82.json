@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:54:00.079Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "look after",
+   "past": "looked after",
+   "pastParticiple": "looked after"
+  },
+  "isIrregular": false,
+  "translation": "s'occuper de",
+  "explanation": "Your answer is a literal translation, which is incorrect. The phrasal verb 'to look after' means to take care of someone, which translates to 's'occuper de' in French."
+ }
+}

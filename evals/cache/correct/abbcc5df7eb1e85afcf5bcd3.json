@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:57:15.032Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "sow",
+   "past": "sowed",
+   "pastParticiple": "sown / sowed"
+  },
+  "isIrregular": true,
+  "translation": "semer",
+  "explanation": "Your answer 'semer' is the correct French translation for the verb 'to sow' in this context."
+ }
+}

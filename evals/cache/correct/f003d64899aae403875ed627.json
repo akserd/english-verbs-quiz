@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:57:52.536Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "miss",
+   "past": "missed",
+   "pastParticiple": "missed"
+  },
+  "isIrregular": false,
+  "translation": "manquer",
+  "explanation": "Your answer 'miss' is correct. In French, 'tu me manques' translates to 'I miss you' in English, where the verb 'miss' expresses the feeling of someone's absence."
+ }
+}

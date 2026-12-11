@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:59:52.649Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "teach",
+   "past": "taught",
+   "pastParticiple": "taught"
+  },
+  "isIrregular": true,
+  "translation": "teach",
+  "explanation": "The French verb \"apprendre\" in the sense of passing on knowledge to someone means \"to teach\" in English. Your answer is correct."
+ }
+}

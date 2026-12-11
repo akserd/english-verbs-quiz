@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:51:29.931Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "fly",
+   "past": "flew",
+   "pastParticiple": "flown"
+  },
+  "isIrregular": true,
+  "translation": "filer",
+  "explanation": "In the expression 'time flies', the verb means to pass very quickly, which translates correctly to 'filer' in French."
+ }
+}

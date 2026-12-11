@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T10:00:07.806Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "attend",
+   "past": "attended",
+   "pastParticiple": "attended"
+  },
+  "isIrregular": false,
+  "translation": "attend",
+  "explanation": "Assist is a false friend in this context. To express being present at an event, the correct English verb is 'attend'."
+ }
+}

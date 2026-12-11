@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:52:00.073Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "found",
+   "past": "founded",
+   "pastParticiple": "founded"
+  },
+  "isIrregular": false,
+  "translation": "fonder",
+  "explanation": "The verb 'to found' meaning to establish translates to 'fonder' in French. 'Trouver' means to find."
+ }
+}

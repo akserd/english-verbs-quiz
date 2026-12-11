@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:59:37.702Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "learn",
+   "past": "learned / learnt",
+   "pastParticiple": "learned / learnt"
+  },
+  "isIrregular": true,
+  "translation": "apprendre",
+  "explanation": "Your answer 'learn' is correct. In this context, 'apprendre' means to find out or receive news, which translates to 'learn' in English."
+ }
+}

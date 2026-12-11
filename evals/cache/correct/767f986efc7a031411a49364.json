@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:58:52.487Z",
+ "output": {
+  "verdict": "accepted_typo",
+  "isCorrect": true,
+  "forms": {
+   "base": "sit",
+   "past": "sat",
+   "pastParticiple": "sat"
+  },
+  "isIrregular": true,
+  "translation": "sit",
+  "explanation": "Your answer 'set' is a slight typo for the correct verb 'sit'. The expected translation for 's'asseoir' is 'sit'."
+ }
+}

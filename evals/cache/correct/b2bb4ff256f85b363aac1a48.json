@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:53:15.011Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "get over",
+   "past": "got over",
+   "pastParticiple": "gotten over"
+  },
+  "isIrregular": true,
+  "translation": "se remettre de",
+  "explanation": "The phrasal verb \"to get over\" in this context means to recover from an illness or emotional shock. The literal translation \"passer par-dessus\" does not correctly convey this meaning in French. The expected translation is \"se remettre de\"."
+ }
+}

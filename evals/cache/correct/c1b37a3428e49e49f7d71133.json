@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:55:48.367Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "fly",
+   "past": "flew",
+   "pastParticiple": "flown"
+  },
+  "isIrregular": true,
+  "translation": "voler",
+  "explanation": "Your answer 'voler' is correct. It is the exact translation for the verb 'to fly' in the sense of moving through the air."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:54:07.450Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "turn down",
+   "past": "turned down",
+   "pastParticiple": "turned down"
+  },
+  "isIrregular": false,
+  "translation": "refuser",
+  "explanation": "The phrasal verb \"to turn down\" meaning to refuse or reject is correctly translated as \"refuser\" in French."
+ }
+}
