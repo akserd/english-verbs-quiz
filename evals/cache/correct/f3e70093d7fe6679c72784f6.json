@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:33:13.656Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "go",
+   "past": "went",
+   "pastParticiple": "gone"
+  },
+  "isIrregular": true,
+  "translation": "go",
+  "explanation": "Your answer is correct. \"Aller\" translates to \"to go\" in this context. The base form is \"go\"."
+ }
+}

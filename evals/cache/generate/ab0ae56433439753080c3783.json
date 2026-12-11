@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:31.536Z",
+ "output": {
+  "shownVerb": "to write",
+  "sentence": "She likes to write letters to her grandparents every single week.",
+  "sense": "to compose text on a surface",
+  "englishBase": "write"
+ }
+}

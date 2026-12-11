@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:29:19.494Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "put off",
+   "past": "put off",
+   "pastParticiple": "put off"
+  },
+  "isIrregular": true,
+  "translation": "repousser",
+  "explanation": "Your answer 'repousser' is the exact and most natural translation for 'to put off' meaning to postpone. Well done!"
+ }
+}

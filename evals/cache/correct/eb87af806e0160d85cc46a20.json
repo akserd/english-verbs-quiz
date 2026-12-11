@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:32:01.480Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "stride",
+   "past": "strode",
+   "pastParticiple": "stridden"
+  },
+  "isIrregular": true,
+  "translation": "marcher à grands pas",
+  "explanation": "Your answer is correct. 'Marcher à grands pas' is the exact translation for 'to stride' in this context."
+ }
+}

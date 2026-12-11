@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:30:01.518Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "break down",
+   "past": "broke down",
+   "pastParticiple": "broken down"
+  },
+  "isIrregular": true,
+  "translation": "tomber en panne",
+  "explanation": "Your answer is correct. \"Tomber en panne\" is the exact and most natural translation for a vehicle that stops working."
+ }
+}

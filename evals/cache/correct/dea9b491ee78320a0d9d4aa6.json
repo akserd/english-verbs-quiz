@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:30:19.612Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "pretend",
+   "past": "pretended",
+   "pastParticiple": "pretended"
+  },
+  "isIrregular": false,
+  "translation": "prétendre",
+  "explanation": "Your answer \"prétendre\" is the correct and most natural translation for \"to pretend\" in this context. Well done!"
+ }
+}

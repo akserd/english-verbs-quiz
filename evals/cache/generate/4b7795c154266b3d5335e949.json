@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:19.473Z",
+ "output": {
+  "shownVerb": "to throw",
+  "sentence": "She decided to throw the old ball into the yard for her dog.",
+  "sense": "to propel something through the air with a movement of the arm and hand",
+  "englishBase": "throw"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:34:46.378Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "lie",
+   "past": "lied",
+   "pastParticiple": "lied"
+  },
+  "isIrregular": false,
+  "translation": "mentir",
+  "explanation": "Your answer means to lie down physically. In this sentence, the verb means to say something untrue, which translates to mentir."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:23:30.451Z",
+ "output": {
+  "shownVerb": "fermer",
+  "sentence": "N'oubliez pas de fermer la porte à clé.",
+  "sense": "to close",
+  "englishBase": "close"
+ }
+}

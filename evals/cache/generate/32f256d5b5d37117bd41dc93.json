@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:01.450Z",
+ "output": {
+  "shownVerb": "supporter",
+  "sentence": "Je ne peux plus supporter ce bruit incessant pendant mon travail.",
+  "sense": "to tolerate",
+  "englishBase": "bear"
+ }
+}

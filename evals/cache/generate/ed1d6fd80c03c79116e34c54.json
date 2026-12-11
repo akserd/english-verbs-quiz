@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:13.212Z",
+ "output": {
+  "shownVerb": "s'accrocher",
+  "sentence": "Il faut s'accrocher à ses rêves malgré les difficultés.",
+  "sense": "to cling",
+  "englishBase": "cling"
+ }
+}

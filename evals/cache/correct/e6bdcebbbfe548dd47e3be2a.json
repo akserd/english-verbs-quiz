@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:39:45.382Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "sleep",
+   "past": "slept",
+   "pastParticiple": "slept"
+  },
+  "isIrregular": true,
+  "translation": "to sleep",
+  "explanation": "Your answer is empty or invalid. The correct English translation for \"dormir\" in this context is \"sleep\"."
+ }
+}

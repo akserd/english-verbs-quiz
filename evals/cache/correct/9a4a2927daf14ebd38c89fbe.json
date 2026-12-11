@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:33:01.668Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "sew",
+   "past": "sewed",
+   "pastParticiple": "sewn / sewed"
+  },
+  "isIrregular": true,
+  "translation": "coudre",
+  "explanation": "Your answer is correct. 'Coudre' is the exact translation of the verb 'to sew'."
+ }
+}

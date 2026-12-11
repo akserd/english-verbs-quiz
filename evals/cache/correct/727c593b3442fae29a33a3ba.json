@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:25:47.472Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "lie",
+   "past": "lay",
+   "pastParticiple": "lain"
+  },
+  "isIrregular": true,
+  "translation": "s'allonger",
+  "explanation": "Your answer 's'allonger' is correct for the verb 'to lie' meaning to rest in a horizontal position."
+ }
+}

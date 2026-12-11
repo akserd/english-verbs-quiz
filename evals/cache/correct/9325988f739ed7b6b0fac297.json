@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:28:43.848Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "get over",
+   "past": "got over",
+   "pastParticiple": "got over / gotten over"
+  },
+  "isIrregular": true,
+  "translation": "se remettre de",
+  "explanation": "Your answer 'se remettre' is the correct translation for 'to get over' meaning to recover from something. Well done!"
+ }
+}

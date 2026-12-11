@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { GenerateRequestSchema } from '../shared/contract';
 import { qManquer } from '../../tests/fakes/fixtures';
-import { normVerb, questionJsonSchema, validateGenerated } from './quiz';
+import { normVerb, questionJsonSchema, reconcileVerdict, validateGenerated } from './quiz';
+import { correctionLie } from '../../tests/fakes/fixtures';
 
 const frEn = GenerateRequestSchema.parse({ direction: 'fr-en', verbType: 'regular', difficulty: 'easy' });
 const enFr = GenerateRequestSchema.parse({ direction: 'en-fr', verbType: 'regular', difficulty: 'easy' });
@@ -23,4 +24,13 @@ describe('validateGenerated', () => {
 describe('questionJsonSchema', () => {
   it('is an object schema requiring the generated fields', () =>
     expect(questionJsonSchema.required).toEqual(expect.arrayContaining(['shownVerb', 'sentence', 'sense', 'englishBase'])));
+});
+
+describe('reconcileVerdict', () => {
+  const base = { ...correctionLie, translation: "s'allonger" };
+  it('upgrades a synonym verdict when the answer is the best translation', () =>
+    expect(reconcileVerdict({ ...base, verdict: 'accepted_synonym' }, 'Allonger')).toMatchObject({ verdict: 'correct', isCorrect: true }));
+  it('keeps the verdict when the answer differs from the translation', () =>
+    expect(reconcileVerdict({ ...base, verdict: 'accepted_synonym' }, 'se coucher').verdict).toBe('accepted_synonym'));
+  it('keeps typo verdicts', () => expect(reconcileVerdict({ ...base, verdict: 'accepted_typo' }, "s'allonger").verdict).toBe('accepted_typo'));
 });

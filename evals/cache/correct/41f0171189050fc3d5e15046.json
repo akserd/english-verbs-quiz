@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:30:43.800Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "realize",
+   "past": "realized",
+   "pastParticiple": "realized"
+  },
+  "isIrregular": false,
+  "translation": "se rendre compte",
+  "explanation": "Your answer \"réaliser\" is commonly accepted in French for this meaning, even though \"se rendre compte\" is also very frequent. Well done!"
+ }
+}

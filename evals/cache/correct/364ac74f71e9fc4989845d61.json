@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:32:55.602Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "sow",
+   "past": "sowed",
+   "pastParticiple": "sowed / sown"
+  },
+  "isIrregular": true,
+  "translation": "semer",
+  "explanation": "Your answer is correct. 'Semer' is the exact and most natural translation for sowing seeds."
+ }
+}

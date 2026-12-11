@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:30:49.796Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "support",
+   "past": "supported",
+   "pastParticiple": "supported"
+  },
+  "isIrregular": false,
+  "translation": "subvenir aux besoins de",
+  "explanation": "In this context, 'to support' means to provide for financially, which translates to 'subvenir aux besoins de'. The learner's answer 'supporter' is a false friend when used for financial maintenance; 'supporter' generally means to bear or endure."
+ }
+}

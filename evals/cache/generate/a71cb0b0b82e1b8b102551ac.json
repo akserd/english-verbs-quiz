@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:49.448Z",
+ "output": {
+  "shownVerb": "prétendre",
+  "sentence": "Elle a prétendu être malade pour éviter la réunion importante.",
+  "sense": "to claim or assert something that is often false",
+  "englishBase": "pretend"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:28:37.579Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "cost",
+   "past": "cost",
+   "pastParticiple": "cost"
+  },
+  "isIrregular": true,
+  "translation": "coûter",
+  "explanation": "Your answer is completely correct. \"Coûter\" is the exact and most expected translation for the verb \"to cost\" in this context."
+ }
+}

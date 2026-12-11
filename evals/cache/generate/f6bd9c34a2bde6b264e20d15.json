@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:55.342Z",
+ "output": {
+  "shownVerb": "boire",
+  "sentence": "Chaque matin, il aime boire un grand verre de jus d'orange frais.",
+  "sense": "to consume a liquid",
+  "englishBase": "drink"
+ }
+}

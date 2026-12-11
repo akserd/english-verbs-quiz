@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:29:13.443Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "put off",
+   "past": "put off",
+   "pastParticiple": "put off"
+  },
+  "isIrregular": true,
+  "translation": "reporter",
+  "explanation": "Your answer 'reporter' is correct. The phrasal verb 'to put off' means to postpone an event. Other valid translations include 'remettre'."
+ }
+}

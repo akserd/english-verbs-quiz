@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:31:37.617Z",
+ "output": {
+  "verdict": "accepted_typo",
+  "isCorrect": true,
+  "forms": {
+   "base": "tear",
+   "past": "tore",
+   "pastParticiple": "torn"
+  },
+  "isIrregular": true,
+  "translation": "déchirer",
+  "explanation": "Your answer is almost correct, but there is a spelling mistake. The expected translation is déchirer."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:28:31.750Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "quit",
+   "past": "quit / quitted",
+   "pastParticiple": "quit / quitted"
+  },
+  "isIrregular": true,
+  "translation": "quitter",
+  "explanation": "Your answer 'démissionner' is a very good and natural translation for 'to quit' when leaving a job. The most direct literal translation for this context is 'quitter' or 'abandonner', but démissionner is completely correct."
+ }
+}

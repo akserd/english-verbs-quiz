@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:29:07.651Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "give up",
+   "past": "gave up",
+   "pastParticiple": "given up"
+  },
+  "isIrregular": true,
+  "translation": "arr1ater",
+  "explanation": "To give up smoking means to stop the habit. The correct French translation is arr1ter or abandonner, not donner."
+ }
+}

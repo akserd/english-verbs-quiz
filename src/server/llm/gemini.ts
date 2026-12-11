@@ -39,6 +39,8 @@ export function createGeminiClient(opts: GeminiClientOptions): LlmClient {
           responseMimeType: 'application/json',
           responseJsonSchema: req.jsonSchema,
           ...(req.temperature !== undefined ? { temperature: req.temperature } : {}),
+          // Correction must reason step by step (spec §4): let the model think briefly before the JSON.
+          ...(req.kind === 'correct' ? { thinkingConfig: { thinkingLevel: 'low' } } : {}),
         },
       };
       const res = await fetchImpl(url, {

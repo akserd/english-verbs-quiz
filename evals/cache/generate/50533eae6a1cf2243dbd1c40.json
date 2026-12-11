@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:23:21.933Z",
+ "output": {
+  "shownVerb": "to smile",
+  "sentence": "She always smiles when she hears good news.",
+  "sense": "to form one's features into a pleased or kind expression",
+  "englishBase": "smile"
+ }
+}

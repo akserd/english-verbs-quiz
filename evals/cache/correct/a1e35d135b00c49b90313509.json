@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:27:13.681Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "fly",
+   "past": "flew",
+   "pastParticiple": "flown"
+  },
+  "isIrregular": true,
+  "translation": "filer",
+  "explanation": "Your answer 'filer' is a great and natural translation for time flying quickly. The most common translation is 'filer' or 'passer très vite'."
+ }
+}

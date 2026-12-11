@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:32:43.683Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "dwell",
+   "past": "dwelt / dwelled",
+   "pastParticiple": "dwelt / dwelled"
+  },
+  "isIrregular": true,
+  "translation": "s'attarder",
+  "explanation": "The verb \"to dwell\" in the sense of thinking about something for too long translates to \"s'attarder\" or \"méditer\". \"Habiter\" means to live in a place."
+ }
+}

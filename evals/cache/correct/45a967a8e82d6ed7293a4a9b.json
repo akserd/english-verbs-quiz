@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:36:02.082Z",
+ "output": {
+  "verdict": "accepted_synonym",
+  "isCorrect": true,
+  "forms": {
+   "base": "hang",
+   "past": "hanged",
+   "pastParticiple": "hanged"
+  },
+  "isIrregular": false,
+  "translation": "pendre",
+  "explanation": "While 'pendre' is a correct translation of 'hang' in general, the specific execution sense for a person is usually translated as 'pendre' or more precisely 'pendre' (though 'pendre' is often accepted, 'pendre' is a valid synonym here)."
+ }
+}

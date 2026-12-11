@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:07.388Z",
+ "output": {
+  "shownVerb": "to deserve",
+  "sentence": "She really deserves a promotion after all her hard work this year.",
+  "sense": "to be worthy of",
+  "englishBase": "deserve"
+ }
+}

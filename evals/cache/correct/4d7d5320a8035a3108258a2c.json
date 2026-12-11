@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:39:07.927Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "come across",
+   "past": "came across",
+   "pastParticiple": "come across"
+  },
+  "isIrregular": true,
+  "translation": "come across",
+  "explanation": "\"Fall on\" is a literal translation and does not mean to meet by chance. The correct phrasal verb is \"come across\" or \"run into\"."
+ }
+}

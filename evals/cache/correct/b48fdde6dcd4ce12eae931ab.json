@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:31:43.944Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "shed",
+   "past": "shed",
+   "pastParticiple": "shed"
+  },
+  "isIrregular": true,
+  "translation": "perdre",
+  "explanation": "Your answer is correct. In this context, 'to shed' translates to 'perdre' as trees lose their leaves in autumn."
+ }
+}

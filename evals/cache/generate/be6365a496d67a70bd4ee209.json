@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:25.358Z",
+ "output": {
+  "shownVerb": "prétendre",
+  "sentence": "Elle a décidé de prétendre qu'elle était malade pour éviter la réunion.",
+  "sense": "to simulate or act as if something is true",
+  "englishBase": "pretend"
+ }
+}

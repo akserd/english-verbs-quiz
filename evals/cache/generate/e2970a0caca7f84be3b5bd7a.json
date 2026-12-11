@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:19.453Z",
+ "output": {
+  "shownVerb": "to seek",
+  "sentence": "Many refugees seek asylum in neighboring countries to escape the ongoing conflict.",
+  "sense": "to attempt to find or obtain something",
+  "englishBase": "seek"
+ }
+}

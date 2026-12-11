@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:33:42.483Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "take",
+   "past": "took",
+   "pastParticiple": "taken"
+  },
+  "isIrregular": true,
+  "translation": "take",
+  "explanation": "To take an exam is the correct expression in English. 'Pass an exam' means you have successfully succeeded it, but here the speaker is only waiting for the results."
+ }
+}

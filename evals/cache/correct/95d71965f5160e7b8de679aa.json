@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:31:25.543Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "deceive",
+   "past": "deceived",
+   "pastParticiple": "deceived"
+  },
+  "isIrregular": false,
+  "translation": "tromper",
+  "explanation": "The verb 'to deceive' in the sense of tricking someone is best translated as 'tromper'. 'Décevoir' is a false friend which actually means 'to disappoint'."
+ }
+}

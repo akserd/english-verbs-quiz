@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:37:38.028Z",
+ "output": {
+  "verdict": "accepted_typo",
+  "isCorrect": true,
+  "forms": {
+   "base": "seek",
+   "past": "sought",
+   "pastParticiple": "sought"
+  },
+  "isIrregular": true,
+  "translation": "chercher",
+  "explanation": "Your answer 'chercer' is a minor spelling mistake for 'chercher'. The correct translation is 'chercher'."
+ }
+}

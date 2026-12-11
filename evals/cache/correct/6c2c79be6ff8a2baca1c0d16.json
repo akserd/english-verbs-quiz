@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:29:55.640Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "turn down",
+   "past": "turned down",
+   "pastParticiple": "turned down"
+  },
+  "isIrregular": false,
+  "translation": "refuser",
+  "explanation": "In this context, to turn down means to refuse an offer. Your answer means to lower or decrease something, which is incorrect here. The expected translation is refuser."
+ }
+}

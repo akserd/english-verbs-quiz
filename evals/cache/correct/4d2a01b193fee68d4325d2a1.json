@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:35:08.696Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "pretend",
+   "past": "pretended",
+   "pastParticiple": "pretended"
+  },
+  "isIrregular": false,
+  "translation": "faire semblant",
+  "explanation": "The English verb 'to pretend' usually translates to 'faire semblant' rather than 'prétendre', which is a false friend in this context. 'Prétendre' in French usually means to claim or assert something."
+ }
+}

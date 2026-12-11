@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:33:49.581Z",
+ "output": {
+  "verdict": "correct",
+  "isCorrect": true,
+  "forms": {
+   "base": "make",
+   "past": "made",
+   "pastParticiple": "made"
+  },
+  "isIrregular": true,
+  "translation": "make",
+  "explanation": "Your answer is correct. The verb 'rendre' in the sense of causing a state is translated as 'make' in English."
+ }
+}

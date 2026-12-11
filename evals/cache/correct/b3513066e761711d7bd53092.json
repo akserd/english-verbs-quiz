@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:38:52.899Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "give back",
+   "past": "gave back",
+   "pastParticiple": "given back"
+  },
+  "isIrregular": true,
+  "translation": "give back",
+  "explanation": "Render is a false friend in this context and means to cause to become or to present. The correct translation for 'rendre un livre' is 'give back' or 'return'."
+ }
+}

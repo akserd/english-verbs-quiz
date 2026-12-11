@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:30:31.734Z",
+ "output": {
+  "verdict": "incorrect",
+  "isCorrect": false,
+  "forms": {
+   "base": "attend",
+   "past": "attended",
+   "pastParticiple": "attended"
+  },
+  "isIrregular": false,
+  "translation": "assister à",
+  "explanation": "Your answer 'attendre' is a false friend and means 'to wait' in English. The correct translation for 'to attend' in the sense of being present at an event is 'assister à'."
+ }
+}

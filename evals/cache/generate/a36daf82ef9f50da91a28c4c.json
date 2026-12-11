@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:43.521Z",
+ "output": {
+  "shownVerb": "mériter",
+  "sentence": "Elle a vraiment mérité cette promotion après tant d'efforts.",
+  "sense": "to be worthy of or earn something",
+  "englishBase": "deserve"
+ }
+}

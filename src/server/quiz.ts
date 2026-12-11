@@ -61,10 +61,26 @@ export async function generateQuestion(llm: LlmClient, req: GenerateRequest): Pr
 
 export const correctionJsonSchema = z.toJSONSchema(z.object(CorrectionSchema.shape)) as Record<string, unknown>;
 
+/** Answer normalised for comparison: case, spaces, leading "to ", French reflexive pronoun. */
+export const normAnswer = (s: string) =>
+  normVerb(s)
+    .replace(/^(?:se |s')/, '')
+    .trim();
+
+/**
+ * Consistency guard: when the learner typed exactly the model's own best translation,
+ * the verdict is "correct" (spec §4: an expected translation), whatever label the model picked.
+ */
+export function reconcileVerdict(c: Correction, userAnswer: string): Correction {
+  const same = normAnswer(userAnswer) !== '' && normAnswer(userAnswer) === normAnswer(c.translation);
+  if (!same || c.verdict === 'correct' || c.verdict === 'accepted_typo' || c.verdict === 'accepted_form') return c;
+  return { ...c, verdict: 'correct', isCorrect: true };
+}
+
 export async function correctAnswer(llm: LlmClient, req: CorrectRequest): Promise<Correction> {
   const r = CorrectRequestSchema.parse(req);
   const { system, prompt } = buildCorrectionPrompt(r);
   return callValidated(llm, { kind: 'correct', system, prompt, jsonSchema: correctionJsonSchema, temperature: 0 }, (raw) =>
-    CorrectionSchema.parse(raw),
+    reconcileVerdict(CorrectionSchema.parse(raw), r.userAnswer),
   );
 }

@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:37:07.645Z",
+ "output": {
+  "shownVerb": "to bear",
+  "sentence": "She could not bear the loud noise of the construction outside.",
+  "sense": "to tolerate",
+  "englishBase": "bear"
+ }
+}

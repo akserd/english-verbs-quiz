@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:25:37.274Z",
+ "output": {
+  "shownVerb": "nettoyer",
+  "sentence": "Elle aime nettoyer sa chambre tous les samedis matin.",
+  "sense": "to clean",
+  "englishBase": "clean"
+ }
+}

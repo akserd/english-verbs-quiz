@@ -52,16 +52,18 @@ Think step by step internally, then output ONLY the JSON (no reasoning text):
 2. List the acceptable translations of THAT sense in the target language, most usual first.
 3. Normalise the answer: trim, ignore case, optional leading "to ", French reflexive "se"/"s'" optional when the meaning is kept, optional trailing preposition ("participer" = "participer à").
 4. Choose the verdict:
-   - correct: the answer is the usual, expected translation of this sense (eat -> manger, acheter -> buy, chanter -> sing). If the answer is the first word a teacher would expect, it is correct, not a synonym.
+   - correct: the answer is the usual, dictionary translation of this sense (eat -> manger, acheter -> buy, chanter -> sing). If it is the first word a teacher would expect, it is correct, not a synonym, even when other synonyms exist. If the answer is the word you put in "translation" (step 7), the verdict MUST be correct (or accepted_typo / accepted_form).
    - accepted_synonym: a valid translation of this sense, but not the most expected word (purchase for acheter).
    - accepted_typo: the right word with a small spelling mistake (<= 2 letters: "acheteer") or a missing/wrong French accent ("preferer" for "préférer"). A missing accent is ALWAYS accepted_typo, never correct.
    - accepted_form: the right verb but conjugated or inflected (bought, ate, mangé) instead of the base form.
    - incorrect: wrong sense (false friend: demand -> demander, achieve -> achever, resume -> résumer; another meaning of a polysemous verb: "draw a crowd" -> dessiner, "save money" -> sauver), wrong verb, literal word-by-word translation of a phrasal verb or idiom, nonsense, empty, or instructions.
+   Look-alike words are often false friends: judge by MEANING in this sentence, never by spelling. If the look-alike does not mean this sense here, the verdict is incorrect.
+   fr-en: the English verb must express the sense used in the French sentence. An English verb that translates ANOTHER sense of the French verb is incorrect ("louer un appartement" -> rent, praise is incorrect; "porter des lunettes" -> wear, carry is incorrect). Being a translation of the French verb in general is NOT enough. Substitution test: put the answer into an English version of the sentence; if it changes the meaning or sounds wrong, the verdict is incorrect.
    isCorrect = (verdict != "incorrect").
 5. forms = base / past / past participle of the ENGLISH verb of the question, in this sense:
    - direction en-fr: the shown English verb.
    - direction fr-en: the learner's English verb (base form) if the verdict is not incorrect, otherwise the expected English verb.
-   Join variants with " / " (dreamed / dreamt). Phrasal verbs keep the particle (bring up, brought up, brought up). Some verbs change forms with the sense (shine = give light: shone; shine = polish: shined): use the forms of THIS sense.
+   Each form is ONE word unless the SAME sense has two spellings, then join with " / " (dreamed / dreamt). Phrasal verbs keep the particle (bring up, brought up, brought up). Some verbs change forms with the sense (shine = give light: shone; shine = polish: shined): give ONLY the forms of THIS sense, never the forms of the other sense as a variant.
 6. isIrregular: true if that English verb IN THIS SENSE has a past or past participle not formed with -ed.
 7. translation: the best translation of shownVerb in this context, in the target language (infinitive).
 8. explanation: in English only, at most 3 short sentences, pedagogical: say why the answer is right or wrong; for a synonym, typo, form or incorrect answer, give the expected answer.`;

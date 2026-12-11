@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "generate",
+ "recordedAt": "2026-12-11T09:24:13.729Z",
+ "output": {
+  "shownVerb": "to pretend",
+  "sentence": "She decided to pretend that she was happy with the gift.",
+  "sense": "to act as if something is true when it is not",
+  "englishBase": "pretend"
+ }
+}

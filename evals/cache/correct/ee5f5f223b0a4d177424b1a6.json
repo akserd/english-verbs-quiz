@@ -1,0 +1,17 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "correct",
+ "recordedAt": "2026-12-11T09:38:45.343Z",
+ "output": {
+  "verdict": "accepted_form",
+  "isCorrect": true,
+  "forms": {
+   "base": "go",
+   "past": "went",
+   "pastParticiple": "gone"
+  },
+  "isIrregular": true,
+  "translation": "aller",
+  "explanation": "You provided the past tense form \"went\" instead of the base form \"go\". However, this is accepted as the correct verb."
+ }
+}
