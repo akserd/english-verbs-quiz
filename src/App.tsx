@@ -3,12 +3,22 @@ import { DEFAULT_SETTINGS, Settings, type QuizSettings } from './client/Settings
 import { QuestionCard } from './client/QuestionCard';
 import { CorrectionPanel } from './client/CorrectionPanel';
 import { useQuiz } from './client/useQuiz';
+import { StatsPanel } from './client/StatsPanel';
+import { createProgressStore } from './client/progress';
 import { T } from './shared/testids';
 import './client/styles.css';
 
 export default function App() {
   const [settings, setSettings] = useState<QuizSettings>(DEFAULT_SETTINGS);
-  const { state, load, answer } = useQuiz({ nextRequest: () => ({ ...settings, avoid: [] }) });
+  const [progress] = useState(() => createProgressStore(localStorage));
+  const [stats, setStats] = useState(() => progress.stats());
+  const { state, load, answer } = useQuiz({
+    nextRequest: () => ({ ...settings, avoid: progress.recent() }),
+    onCorrected: (question, correction) => {
+      progress.record(question.englishBase, correction.isCorrect);
+      setStats(progress.stats());
+    },
+  });
 
   return (
     <main className="app">
@@ -42,6 +52,7 @@ export default function App() {
       {state.phase === 'correction' && (
         <CorrectionPanel correction={state.correction} userAnswer={state.userAnswer} onNext={load} />
       )}
+      <StatsPanel stats={stats} />
     </main>
   );
 }
